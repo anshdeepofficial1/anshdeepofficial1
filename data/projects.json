@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-11-27T16:40:11+00:00",
-  "active_project": "AniDash",
+  "generated_at": "2026-11-28T15:31:18+00:00",
+  "active_project": "AniDash-Website",
   "projects": [
     {
       "repo": "AniDash",
@@ -12,16 +12,28 @@
       "language": "Dart",
       "stars": 33,
       "forks": 1,
-      "issues": 0,
-      "pushed_at": "2026-11-27T08:46:35Z",
+      "issues": 1,
+      "pushed_at": "2026-11-28T10:13:23Z",
       "release": {
-        "tag": "v3.3.8",
-        "name": "AniDash v3.3.8",
-        "published_at": "2026-11-25T19:16:51Z",
-        "downloads": 634,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v3.3.8"
+        "tag": "v3.3.10",
+        "name": "AniDash v3.3.10",
+        "published_at": "2026-11-28T08:14:14Z",
+        "downloads": 232,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v3.3.10"
       },
       "commits": [
+        {
+          "sha": "d9382f7",
+          "message": "fix AniDash Go paired device sync",
+          "date": "2026-11-28T07:51:27Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/d9382f71cf4d39bfeb96a62f9d6e16864d13fe61"
+        },
+        {
+          "sha": "64c82d6",
+          "message": "feat: add AniDash Go device pairing",
+          "date": "2026-11-28T06:35:46Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/64c82d64ce4453c1e3b2721bed01da2d31b9b5d7"
+        },
         {
           "sha": "801ea97",
           "message": "release: fix episode navigation and progress sync v3.3.8",
@@ -33,18 +45,6 @@
           "message": "Merge PR #86: preserve exact AniList playback position",
           "date": "2026-11-24T16:17:03Z",
           "url": "https://github.com/anshdeepofficial1/AniDash/commit/cb7318821c35b54208ee7904c76bdca6e7671191"
-        },
-        {
-          "sha": "caf454f",
-          "message": "release: add automatic source recovery v3.3.7",
-          "date": "2026-11-24T15:41:13Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/caf454ffc6187fc133b509ea545541cd873048c9"
-        },
-        {
-          "sha": "53ed31f",
-          "message": "Polish episode source status UI",
-          "date": "2026-11-24T15:17:08Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/53ed31f34d5aca5e2240a691c8bfd2dfb92d607d"
         }
       ]
     },
@@ -63,7 +63,7 @@
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 343,
+        "downloads": 349,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -147,7 +147,7 @@
         "tag": "v2.2.7",
         "name": "ZYLO v2.2.7",
         "published_at": "2026-11-20T11:49:10Z",
-        "downloads": 780,
+        "downloads": 949,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.2.7"
       },
       "commits": [
@@ -309,33 +309,33 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "issues": 5,
-      "pushed_at": "2026-11-27T03:27:54Z",
+      "issues": 6,
+      "pushed_at": "2026-11-28T13:04:25Z",
       "release": null,
       "commits": [
         {
-          "sha": "88ac9ff",
-          "message": "Merge pull request #20 from anshdeepofficial1/feature/device-pairing",
-          "date": "2026-11-27T03:27:53Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/88ac9ff4c7945748f3f688468f71c031f6e6c441"
+          "sha": "c893aeb",
+          "message": "Improve dedicated chapter reader with page jump, fit controls and reading progress indicator",
+          "date": "2026-11-28T13:04:25Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/c893aeb83dd25f27f1d485c178946ca9577a65a4"
         },
         {
-          "sha": "bb34c25",
-          "message": "Log sanitized pairing failure categories without credentials",
-          "date": "2026-11-27T03:17:42Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/bb34c25cb38417f602fb5228b2aa5c4c2d990e4b"
+          "sha": "46ab79a",
+          "message": "Constrain mobile settings parent layout and device cards to viewport",
+          "date": "2026-11-28T13:04:11Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/46ab79afdcc68cc584000c28b27f501547fbb9b1"
         },
         {
-          "sha": "886728e",
-          "message": "Document Vercel managed Redis setup and preview isolation",
-          "date": "2026-11-27T03:14:04Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/886728ef8bf0872785743f523e59a682c70cc10d"
+          "sha": "3a3db71",
+          "message": "Merge pull request #29 from anshdeepofficial1/fix/mobile-settings-chapter-reader",
+          "date": "2026-11-28T12:45:10Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/3a3db717c67dba392d1ce9948e7ad127deebfd05"
         },
         {
-          "sha": "e901d0f",
-          "message": "Exercise both Vercel KV and Upstash REST environment configurations",
-          "date": "2026-11-27T03:13:57Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/e901d0fa2f848bfa8af53c2db8e50d57e0318034"
+          "sha": "0b385ca",
+          "message": "Match chapter navigation pattern with newest-first ordering and latest chapter shortcut",
+          "date": "2026-11-28T12:44:36Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/0b385ca434ce8402b8c6405cb57c4976509a449b"
         }
       ]
     },
@@ -459,34 +459,34 @@
   ],
   "recent_activity": [
     {
-      "sha": "88ac9ff",
-      "message": "Merge pull request #20 from anshdeepofficial1/feature/device-pairing",
-      "date": "2026-11-27T03:27:53Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/88ac9ff4c7945748f3f688468f71c031f6e6c441",
+      "sha": "c893aeb",
+      "message": "Improve dedicated chapter reader with page jump, fit controls and reading progress indicator",
+      "date": "2026-11-28T13:04:25Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/c893aeb83dd25f27f1d485c178946ca9577a65a4",
       "project": "AniDash Web",
       "repo": "AniDash-Website"
     },
     {
-      "sha": "bb34c25",
-      "message": "Log sanitized pairing failure categories without credentials",
-      "date": "2026-11-27T03:17:42Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/bb34c25cb38417f602fb5228b2aa5c4c2d990e4b",
+      "sha": "46ab79a",
+      "message": "Constrain mobile settings parent layout and device cards to viewport",
+      "date": "2026-11-28T13:04:11Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/46ab79afdcc68cc584000c28b27f501547fbb9b1",
       "project": "AniDash Web",
       "repo": "AniDash-Website"
     },
     {
-      "sha": "801ea97",
-      "message": "release: fix episode navigation and progress sync v3.3.8",
-      "date": "2026-11-25T18:43:36Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/801ea97d7979d305ccfd883b2e5e38f5b199fa8f",
+      "sha": "d9382f7",
+      "message": "fix AniDash Go paired device sync",
+      "date": "2026-11-28T07:51:27Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/d9382f71cf4d39bfeb96a62f9d6e16864d13fe61",
       "project": "AniDash",
       "repo": "AniDash"
     },
     {
-      "sha": "cb73188",
-      "message": "Merge PR #86: preserve exact AniList playback position",
-      "date": "2026-11-24T16:17:03Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/cb7318821c35b54208ee7904c76bdca6e7671191",
+      "sha": "64c82d6",
+      "message": "feat: add AniDash Go device pairing",
+      "date": "2026-11-28T06:35:46Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/64c82d64ce4453c1e3b2721bed01da2d31b9b5d7",
       "project": "AniDash",
       "repo": "AniDash"
     },

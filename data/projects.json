@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-11-28T15:31:18+00:00",
+  "generated_at": "2026-11-29T15:33:40+00:00",
   "active_project": "AniDash-Website",
   "projects": [
     {
@@ -12,39 +12,39 @@
       "language": "Dart",
       "stars": 33,
       "forks": 1,
-      "issues": 1,
-      "pushed_at": "2026-11-28T10:13:23Z",
+      "issues": 2,
+      "pushed_at": "2026-11-29T10:17:14Z",
       "release": {
         "tag": "v3.3.10",
         "name": "AniDash v3.3.10",
         "published_at": "2026-11-28T08:14:14Z",
-        "downloads": 232,
+        "downloads": 514,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v3.3.10"
       },
       "commits": [
+        {
+          "sha": "d0d42b1",
+          "message": "Document optional opt-in link replies and eight-day hashed ledger retention",
+          "date": "2026-11-29T10:17:14Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/d0d42b1f9aa9948571b38a55875c088928075309"
+        },
+        {
+          "sha": "7a574c8",
+          "message": "Add standalone AniDash Media privacy, terms and data deletion information",
+          "date": "2026-11-29T09:03:46Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/7a574c88943dc5a8d74fdf847718bd6587a2acc7"
+        },
+        {
+          "sha": "7217409",
+          "message": "Remove retired AniDash Watch browser streaming endpoints and stale tests",
+          "date": "2026-11-29T04:31:08Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/7217409be316ddb27c5bb05e54412ea4cf50caa4"
+        },
         {
           "sha": "d9382f7",
           "message": "fix AniDash Go paired device sync",
           "date": "2026-11-28T07:51:27Z",
           "url": "https://github.com/anshdeepofficial1/AniDash/commit/d9382f71cf4d39bfeb96a62f9d6e16864d13fe61"
-        },
-        {
-          "sha": "64c82d6",
-          "message": "feat: add AniDash Go device pairing",
-          "date": "2026-11-28T06:35:46Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/64c82d64ce4453c1e3b2721bed01da2d31b9b5d7"
-        },
-        {
-          "sha": "801ea97",
-          "message": "release: fix episode navigation and progress sync v3.3.8",
-          "date": "2026-11-25T18:43:36Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/801ea97d7979d305ccfd883b2e5e38f5b199fa8f"
-        },
-        {
-          "sha": "cb73188",
-          "message": "Merge PR #86: preserve exact AniList playback position",
-          "date": "2026-11-24T16:17:03Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/cb7318821c35b54208ee7904c76bdca6e7671191"
         }
       ]
     },
@@ -63,7 +63,7 @@
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 349,
+        "downloads": 352,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -147,7 +147,7 @@
         "tag": "v2.2.7",
         "name": "ZYLO v2.2.7",
         "published_at": "2026-11-20T11:49:10Z",
-        "downloads": 949,
+        "downloads": 1058,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.2.7"
       },
       "commits": [
@@ -309,33 +309,33 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "issues": 6,
-      "pushed_at": "2026-11-28T13:04:25Z",
+      "issues": 8,
+      "pushed_at": "2026-11-29T10:36:14Z",
       "release": null,
       "commits": [
+        {
+          "sha": "faa7118",
+          "message": "Move configured media delivery outside Vercel and preserve playback safeguards",
+          "date": "2026-11-28T17:23:26Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/faa7118fbac77188d1fb6cf28e6dcd6b0e3135e9"
+        },
+        {
+          "sha": "26ba7c0",
+          "message": "Reduce speculative media bandwidth and retain optional emergency stop",
+          "date": "2026-11-28T17:21:19Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/26ba7c086e2864149b8e65d187474234d3baad04"
+        },
+        {
+          "sha": "124792f",
+          "message": "Offload public episode metadata to Cloudflare without changing website URL",
+          "date": "2026-11-28T16:34:32Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/124792fb8cebc0bb84be74a1f9c09e3ca3ee9d01"
+        },
         {
           "sha": "c893aeb",
           "message": "Improve dedicated chapter reader with page jump, fit controls and reading progress indicator",
           "date": "2026-11-28T13:04:25Z",
           "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/c893aeb83dd25f27f1d485c178946ca9577a65a4"
-        },
-        {
-          "sha": "46ab79a",
-          "message": "Constrain mobile settings parent layout and device cards to viewport",
-          "date": "2026-11-28T13:04:11Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/46ab79afdcc68cc584000c28b27f501547fbb9b1"
-        },
-        {
-          "sha": "3a3db71",
-          "message": "Merge pull request #29 from anshdeepofficial1/fix/mobile-settings-chapter-reader",
-          "date": "2026-11-28T12:45:10Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/3a3db717c67dba392d1ce9948e7ad127deebfd05"
-        },
-        {
-          "sha": "0b385ca",
-          "message": "Match chapter navigation pattern with newest-first ordering and latest chapter shortcut",
-          "date": "2026-11-28T12:44:36Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/0b385ca434ce8402b8c6405cb57c4976509a449b"
         }
       ]
     },
@@ -459,36 +459,36 @@
   ],
   "recent_activity": [
     {
-      "sha": "c893aeb",
-      "message": "Improve dedicated chapter reader with page jump, fit controls and reading progress indicator",
-      "date": "2026-11-28T13:04:25Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/c893aeb83dd25f27f1d485c178946ca9577a65a4",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
-      "sha": "46ab79a",
-      "message": "Constrain mobile settings parent layout and device cards to viewport",
-      "date": "2026-11-28T13:04:11Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/46ab79afdcc68cc584000c28b27f501547fbb9b1",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
-      "sha": "d9382f7",
-      "message": "fix AniDash Go paired device sync",
-      "date": "2026-11-28T07:51:27Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/d9382f71cf4d39bfeb96a62f9d6e16864d13fe61",
+      "sha": "d0d42b1",
+      "message": "Document optional opt-in link replies and eight-day hashed ledger retention",
+      "date": "2026-11-29T10:17:14Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/d0d42b1f9aa9948571b38a55875c088928075309",
       "project": "AniDash",
       "repo": "AniDash"
     },
     {
-      "sha": "64c82d6",
-      "message": "feat: add AniDash Go device pairing",
-      "date": "2026-11-28T06:35:46Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/64c82d64ce4453c1e3b2721bed01da2d31b9b5d7",
+      "sha": "7a574c8",
+      "message": "Add standalone AniDash Media privacy, terms and data deletion information",
+      "date": "2026-11-29T09:03:46Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/7a574c88943dc5a8d74fdf847718bd6587a2acc7",
       "project": "AniDash",
       "repo": "AniDash"
+    },
+    {
+      "sha": "faa7118",
+      "message": "Move configured media delivery outside Vercel and preserve playback safeguards",
+      "date": "2026-11-28T17:23:26Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/faa7118fbac77188d1fb6cf28e6dcd6b0e3135e9",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
+      "sha": "26ba7c0",
+      "message": "Reduce speculative media bandwidth and retain optional emergency stop",
+      "date": "2026-11-28T17:21:19Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/26ba7c086e2864149b8e65d187474234d3baad04",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
     },
     {
       "sha": "b3b5bd6",

@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-11-30T19:13:40+00:00",
-  "active_project": "AniDash-Website",
+  "generated_at": "2026-12-02T02:30:20+00:00",
+  "active_project": "AniDash",
   "projects": [
     {
       "repo": "AniDash",
@@ -12,16 +12,22 @@
       "language": "Dart",
       "stars": 33,
       "forks": 1,
-      "issues": 2,
-      "pushed_at": "2026-11-30T08:40:31Z",
+      "issues": 1,
+      "pushed_at": "2026-12-01T16:11:14Z",
       "release": {
-        "tag": "v4.0.0",
-        "name": "AniDash v4.0.0",
-        "published_at": "2026-11-30T08:14:41Z",
-        "downloads": 238,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.0.0"
+        "tag": "v4.1.0",
+        "name": "AniDash v4.1.0",
+        "published_at": "2026-12-01T16:10:57Z",
+        "downloads": 129,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.0"
       },
       "commits": [
+        {
+          "sha": "455e958",
+          "message": "release: prepare AniDash 4.1.0",
+          "date": "2026-12-01T16:09:55Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/455e958dd5585d58903e6d28ec7563fbd5bf88a9"
+        },
         {
           "sha": "c8727f2",
           "message": "release: prepare AniDash 4.0 news and social update",
@@ -39,12 +45,6 @@
           "message": "Document optional opt-in link replies and eight-day hashed ledger retention",
           "date": "2026-11-29T10:17:14Z",
           "url": "https://github.com/anshdeepofficial1/AniDash/commit/d0d42b1f9aa9948571b38a55875c088928075309"
-        },
-        {
-          "sha": "7a574c8",
-          "message": "Add standalone AniDash Media privacy, terms and data deletion information",
-          "date": "2026-11-29T09:03:46Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/7a574c88943dc5a8d74fdf847718bd6587a2acc7"
         }
       ]
     },
@@ -63,7 +63,7 @@
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 357,
+        "downloads": 360,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -142,13 +142,13 @@
       "stars": 3,
       "forks": 0,
       "issues": 2,
-      "pushed_at": "2026-11-30T07:36:56Z",
+      "pushed_at": "2026-12-01T12:23:47Z",
       "release": {
-        "tag": "v2.2.8",
-        "name": "ZYLO v2.2.8",
-        "published_at": "2026-11-30T07:36:57Z",
-        "downloads": 144,
-        "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.2.8"
+        "tag": "v2.2.9",
+        "name": "ZYLO v2.2.9 - Playback & Speed Boost Update",
+        "published_at": "2026-12-01T12:23:48Z",
+        "downloads": 156,
+        "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.2.9"
       },
       "commits": [
         {
@@ -310,9 +310,15 @@
       "stars": 0,
       "forks": 0,
       "issues": 10,
-      "pushed_at": "2026-11-30T12:12:20Z",
+      "pushed_at": "2026-11-30T19:54:29Z",
       "release": null,
       "commits": [
+        {
+          "sha": "8421cc3",
+          "message": "Prevent carousel state feedback and duplicate event subscriptions",
+          "date": "2026-11-30T19:54:29Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/8421cc312d8928841cc7b0af555bfd39e78d53ce"
+        },
         {
           "sha": "1795b60",
           "message": "Fix Hindi player recovery and fullscreen without changing SUB/DUB",
@@ -330,12 +336,6 @@
           "message": "Merge pull request #35 from anshdeepofficial1/work/stall-fix",
           "date": "2026-11-30T08:26:29Z",
           "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/326bb1ea9dd1ebee4343a1432ab67e0bac17e48f"
-        },
-        {
-          "sha": "946af2c",
-          "message": "Relay roburnt10.store HLS through Worker (fixes direct CORS block) and show per-server failure reasons",
-          "date": "2026-11-30T08:22:38Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/946af2cf77daa935be706ecbe4090c6a3cf99cd6"
         }
       ]
     },
@@ -459,6 +459,22 @@
   ],
   "recent_activity": [
     {
+      "sha": "455e958",
+      "message": "release: prepare AniDash 4.1.0",
+      "date": "2026-12-01T16:09:55Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/455e958dd5585d58903e6d28ec7563fbd5bf88a9",
+      "project": "AniDash",
+      "repo": "AniDash"
+    },
+    {
+      "sha": "8421cc3",
+      "message": "Prevent carousel state feedback and duplicate event subscriptions",
+      "date": "2026-11-30T19:54:29Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/8421cc312d8928841cc7b0af555bfd39e78d53ce",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
       "sha": "1795b60",
       "message": "Fix Hindi player recovery and fullscreen without changing SUB/DUB",
       "date": "2026-11-30T12:12:20Z",
@@ -467,26 +483,10 @@
       "repo": "AniDash-Website"
     },
     {
-      "sha": "5336ead",
-      "message": "Fix production Discover schedule loading and transparent web header",
-      "date": "2026-11-30T09:35:22Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/5336ead9ad1e0879c33db1a8b620e1dc14be17ff",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
       "sha": "c8727f2",
       "message": "release: prepare AniDash 4.0 news and social update",
       "date": "2026-11-30T07:42:27Z",
       "url": "https://github.com/anshdeepofficial1/AniDash/commit/c8727f2957bd1e3100b0f47dd7bf1e487c7e9c0c",
-      "project": "AniDash",
-      "repo": "AniDash"
-    },
-    {
-      "sha": "225443a",
-      "message": "prepare AniDash 4.0 fixes and compact devices",
-      "date": "2026-11-30T06:30:37Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/225443ae20ca4ce7f5a5da552150fbea1af38f13",
       "project": "AniDash",
       "repo": "AniDash"
     },

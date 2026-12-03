@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-02T02:30:20+00:00",
-  "active_project": "AniDash",
+  "generated_at": "2026-12-03T07:21:06+00:00",
+  "active_project": "NOVA",
   "projects": [
     {
       "repo": "AniDash",
@@ -12,13 +12,13 @@
       "language": "Dart",
       "stars": 33,
       "forks": 1,
-      "issues": 1,
-      "pushed_at": "2026-12-01T16:11:14Z",
+      "issues": 3,
+      "pushed_at": "2026-12-02T02:59:36Z",
       "release": {
         "tag": "v4.1.0",
         "name": "AniDash v4.1.0",
         "published_at": "2026-12-01T16:10:57Z",
-        "downloads": 129,
+        "downloads": 412,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.0"
       },
       "commits": [
@@ -63,7 +63,7 @@
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 360,
+        "downloads": 365,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -139,18 +139,24 @@
       "homepage": "https://zyloweb.vercel.app",
       "description": null,
       "language": "JavaScript",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
-      "issues": 2,
-      "pushed_at": "2026-12-01T12:23:47Z",
+      "issues": 1,
+      "pushed_at": "2026-12-02T06:54:18Z",
       "release": {
         "tag": "v2.2.9",
         "name": "ZYLO v2.2.9 - Playback & Speed Boost Update",
         "published_at": "2026-12-01T12:23:48Z",
-        "downloads": 156,
+        "downloads": 367,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.2.9"
       },
       "commits": [
+        {
+          "sha": "e0e6a93",
+          "message": "docs: refresh ZYLO README for v2.2.9 and web platform",
+          "date": "2026-12-02T06:54:18Z",
+          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/e0e6a931f4430c410c1aed1b6e1f2bffd1485aa1"
+        },
         {
           "sha": "b3b5bd6",
           "message": "fix(release): harden playback and ship ZYLO v2.2.7",
@@ -168,12 +174,6 @@
           "message": "Add files via upload",
           "date": "2026-11-19T07:55:11Z",
           "url": "https://github.com/anshdeepofficial1/ZYLO/commit/cbcbccfdc1491fcbba7826a734b25975f9b1ea7a"
-        },
-        {
-          "sha": "53e62c3",
-          "message": "feat(release): ZYLO v2.2.6 - OTT gating, AniDash-style downloads & 100s forward buffer (versionCode 226)",
-          "date": "2026-11-19T05:19:02Z",
-          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/53e62c3109cf900699153ed9ce39a32d56ae4c47"
         }
       ]
     },
@@ -187,7 +187,7 @@
       "stars": 0,
       "forks": 0,
       "issues": 10,
-      "pushed_at": "2026-11-26T03:55:17Z",
+      "pushed_at": "2026-12-03T04:25:48Z",
       "release": null,
       "commits": [
         {
@@ -459,6 +459,14 @@
   ],
   "recent_activity": [
     {
+      "sha": "e0e6a93",
+      "message": "docs: refresh ZYLO README for v2.2.9 and web platform",
+      "date": "2026-12-02T06:54:18Z",
+      "url": "https://github.com/anshdeepofficial1/ZYLO/commit/e0e6a931f4430c410c1aed1b6e1f2bffd1485aa1",
+      "project": "ZYLO",
+      "repo": "ZYLO"
+    },
+    {
       "sha": "455e958",
       "message": "release: prepare AniDash 4.1.0",
       "date": "2026-12-01T16:09:55Z",
@@ -497,14 +505,6 @@
       "url": "https://github.com/anshdeepofficial1/ZYLO/commit/b3b5bd68b2787f81a0e0337360a4b92a32cc8e1e",
       "project": "ZYLO",
       "repo": "ZYLO"
-    },
-    {
-      "sha": "43143b4",
-      "message": "fix: force attachment downloads for retrieved CopyCloud files",
-      "date": "2026-11-20T11:44:00Z",
-      "url": "https://github.com/anshdeepofficial1/Copy-Cloud/commit/43143b4a92be219ccd49937593c29167d30dde1a",
-      "project": "Copy Cloud",
-      "repo": "Copy-Cloud"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-03T07:21:06+00:00",
-  "active_project": "NOVA",
+  "generated_at": "2026-12-04T14:51:10+00:00",
+  "active_project": "AniDash",
   "projects": [
     {
       "repo": "AniDash",
@@ -12,39 +12,39 @@
       "language": "Dart",
       "stars": 33,
       "forks": 1,
-      "issues": 3,
-      "pushed_at": "2026-12-02T02:59:36Z",
+      "issues": 1,
+      "pushed_at": "2026-12-04T08:01:42Z",
       "release": {
-        "tag": "v4.1.0",
-        "name": "AniDash v4.1.0",
-        "published_at": "2026-12-01T16:10:57Z",
-        "downloads": 412,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.0"
+        "tag": "v4.1.1",
+        "name": "AniDash v4.1.1",
+        "published_at": "2026-12-03T18:01:18Z",
+        "downloads": 302,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.1"
       },
       "commits": [
+        {
+          "sha": "564ba77",
+          "message": "release: prepare AniDash 4.1.1 reliability update",
+          "date": "2026-12-03T17:37:17Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/564ba77b71eb395490dc4b6540bf79223b2dfb61"
+        },
+        {
+          "sha": "3895f9a",
+          "message": "fix: keep UI translation available through final fallback",
+          "date": "2026-12-03T16:24:31Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/3895f9ae23c421bacdb230ee6f641c5772bf78be"
+        },
+        {
+          "sha": "57a03a4",
+          "message": "feat: add app-wide localization and resolve reported regressions",
+          "date": "2026-12-03T16:21:06Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/57a03a49f1c7373fca3475b912ca2e7330292400"
+        },
         {
           "sha": "455e958",
           "message": "release: prepare AniDash 4.1.0",
           "date": "2026-12-01T16:09:55Z",
           "url": "https://github.com/anshdeepofficial1/AniDash/commit/455e958dd5585d58903e6d28ec7563fbd5bf88a9"
-        },
-        {
-          "sha": "c8727f2",
-          "message": "release: prepare AniDash 4.0 news and social update",
-          "date": "2026-11-30T07:42:27Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/c8727f2957bd1e3100b0f47dd7bf1e487c7e9c0c"
-        },
-        {
-          "sha": "225443a",
-          "message": "prepare AniDash 4.0 fixes and compact devices",
-          "date": "2026-11-30T06:30:37Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/225443ae20ca4ce7f5a5da552150fbea1af38f13"
-        },
-        {
-          "sha": "d0d42b1",
-          "message": "Document optional opt-in link replies and eight-day hashed ledger retention",
-          "date": "2026-11-29T10:17:14Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/d0d42b1f9aa9948571b38a55875c088928075309"
         }
       ]
     },
@@ -58,12 +58,12 @@
       "stars": 3,
       "forks": 0,
       "issues": 1,
-      "pushed_at": "2026-11-23T16:37:26Z",
+      "pushed_at": "2026-12-03T16:36:25Z",
       "release": {
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 365,
+        "downloads": 369,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -147,7 +147,7 @@
         "tag": "v2.2.9",
         "name": "ZYLO v2.2.9 - Playback & Speed Boost Update",
         "published_at": "2026-12-01T12:23:48Z",
-        "downloads": 367,
+        "downloads": 541,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.2.9"
       },
       "commits": [
@@ -459,20 +459,28 @@
   ],
   "recent_activity": [
     {
+      "sha": "564ba77",
+      "message": "release: prepare AniDash 4.1.1 reliability update",
+      "date": "2026-12-03T17:37:17Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/564ba77b71eb395490dc4b6540bf79223b2dfb61",
+      "project": "AniDash",
+      "repo": "AniDash"
+    },
+    {
+      "sha": "3895f9a",
+      "message": "fix: keep UI translation available through final fallback",
+      "date": "2026-12-03T16:24:31Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/3895f9ae23c421bacdb230ee6f641c5772bf78be",
+      "project": "AniDash",
+      "repo": "AniDash"
+    },
+    {
       "sha": "e0e6a93",
       "message": "docs: refresh ZYLO README for v2.2.9 and web platform",
       "date": "2026-12-02T06:54:18Z",
       "url": "https://github.com/anshdeepofficial1/ZYLO/commit/e0e6a931f4430c410c1aed1b6e1f2bffd1485aa1",
       "project": "ZYLO",
       "repo": "ZYLO"
-    },
-    {
-      "sha": "455e958",
-      "message": "release: prepare AniDash 4.1.0",
-      "date": "2026-12-01T16:09:55Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/455e958dd5585d58903e6d28ec7563fbd5bf88a9",
-      "project": "AniDash",
-      "repo": "AniDash"
     },
     {
       "sha": "8421cc3",
@@ -489,14 +497,6 @@
       "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/1795b609bcf71422be329c04012442c8a455f88a",
       "project": "AniDash Web",
       "repo": "AniDash-Website"
-    },
-    {
-      "sha": "c8727f2",
-      "message": "release: prepare AniDash 4.0 news and social update",
-      "date": "2026-11-30T07:42:27Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/c8727f2957bd1e3100b0f47dd7bf1e487c7e9c0c",
-      "project": "AniDash",
-      "repo": "AniDash"
     },
     {
       "sha": "b3b5bd6",

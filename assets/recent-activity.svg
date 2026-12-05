@@ -16,15 +16,15 @@
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.16s" fill="freeze"/>
           <circle cx="34" cy="69" r="4" fill="#39d353"/>
           <text x="52" y="72" class="repo" font-size="9">AniDash</text>
-          <text x="145" y="72" class="bright" font-size="10">release: prepare AniDash 4.1.1 reliability update</text>
-          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">564ba77 · Dec 03</text>
+          <text x="145" y="72" class="bright" font-size="10">fix: refresh MAL session before device pairing</text>
+          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">2cf7946 · Dec 05</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.27s" fill="freeze"/>
           <circle cx="34" cy="103" r="4" fill="#39d353"/>
           <text x="52" y="106" class="repo" font-size="9">AniDash</text>
-          <text x="145" y="106" class="bright" font-size="10">fix: keep UI translation available through final fallback</text>
-          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">3895f9a · Dec 03</text>
+          <text x="145" y="106" class="bright" font-size="10">fix: avoid unsupported snackbar type in source picker</text>
+          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">0656434 · Dec 05</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.38s" fill="freeze"/>

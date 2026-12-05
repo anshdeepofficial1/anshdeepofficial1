@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-04T14:51:10+00:00",
+  "generated_at": "2026-12-05T15:38:02+00:00",
   "active_project": "AniDash",
   "projects": [
     {
@@ -13,38 +13,38 @@
       "stars": 33,
       "forks": 1,
       "issues": 1,
-      "pushed_at": "2026-12-04T08:01:42Z",
+      "pushed_at": "2026-12-05T08:11:43Z",
       "release": {
-        "tag": "v4.1.1",
-        "name": "AniDash v4.1.1",
-        "published_at": "2026-12-03T18:01:18Z",
-        "downloads": 302,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.1"
+        "tag": "v4.1.5",
+        "name": "AniDash v4.1.5",
+        "published_at": "2026-12-05T07:46:02Z",
+        "downloads": 162,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.5"
       },
       "commits": [
         {
-          "sha": "564ba77",
-          "message": "release: prepare AniDash 4.1.1 reliability update",
-          "date": "2026-12-03T17:37:17Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/564ba77b71eb395490dc4b6540bf79223b2dfb61"
+          "sha": "2cf7946",
+          "message": "fix: refresh MAL session before device pairing",
+          "date": "2026-12-05T08:11:39Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/2cf79461da081f836eaaf5b56f47af84e7876e1d"
         },
         {
-          "sha": "3895f9a",
-          "message": "fix: keep UI translation available through final fallback",
-          "date": "2026-12-03T16:24:31Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/3895f9ae23c421bacdb230ee6f641c5772bf78be"
+          "sha": "0656434",
+          "message": "fix: avoid unsupported snackbar type in source picker",
+          "date": "2026-12-05T07:20:40Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/065643425652bfe10c3d2e41d1398f8e0c0d3997"
         },
         {
-          "sha": "57a03a4",
-          "message": "feat: add app-wide localization and resolve reported regressions",
-          "date": "2026-12-03T16:21:06Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/57a03a49f1c7373fca3475b912ca2e7330292400"
+          "sha": "e56655e",
+          "message": "fix: use supported snackbar status for source match warnings",
+          "date": "2026-12-05T07:12:39Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/e56655ed9f930479e2c20013d90d00e5b01fb1e7"
         },
         {
-          "sha": "455e958",
-          "message": "release: prepare AniDash 4.1.0",
-          "date": "2026-12-01T16:09:55Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/455e958dd5585d58903e6d28ec7563fbd5bf88a9"
+          "sha": "dab638d",
+          "message": "fix: keep source switching inside picker when match is missing",
+          "date": "2026-12-05T07:01:36Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/dab638d41cd7ff3c2918468aecb25ed24e7f4026"
         }
       ]
     },
@@ -63,7 +63,7 @@
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 369,
+        "downloads": 372,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -142,13 +142,13 @@
       "stars": 4,
       "forks": 0,
       "issues": 1,
-      "pushed_at": "2026-12-02T06:54:18Z",
+      "pushed_at": "2026-12-04T16:40:14Z",
       "release": {
-        "tag": "v2.2.9",
-        "name": "ZYLO v2.2.9 - Playback & Speed Boost Update",
-        "published_at": "2026-12-01T12:23:48Z",
-        "downloads": 541,
-        "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.2.9"
+        "tag": "v2.3.0",
+        "name": "ZYLO v2.3.0",
+        "published_at": "2026-12-04T16:40:15Z",
+        "downloads": 219,
+        "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.0"
       },
       "commits": [
         {
@@ -309,8 +309,8 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "issues": 10,
-      "pushed_at": "2026-11-30T19:54:29Z",
+      "issues": 11,
+      "pushed_at": "2026-12-05T08:04:08Z",
       "release": null,
       "commits": [
         {
@@ -459,18 +459,18 @@
   ],
   "recent_activity": [
     {
-      "sha": "564ba77",
-      "message": "release: prepare AniDash 4.1.1 reliability update",
-      "date": "2026-12-03T17:37:17Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/564ba77b71eb395490dc4b6540bf79223b2dfb61",
+      "sha": "2cf7946",
+      "message": "fix: refresh MAL session before device pairing",
+      "date": "2026-12-05T08:11:39Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/2cf79461da081f836eaaf5b56f47af84e7876e1d",
       "project": "AniDash",
       "repo": "AniDash"
     },
     {
-      "sha": "3895f9a",
-      "message": "fix: keep UI translation available through final fallback",
-      "date": "2026-12-03T16:24:31Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/3895f9ae23c421bacdb230ee6f641c5772bf78be",
+      "sha": "0656434",
+      "message": "fix: avoid unsupported snackbar type in source picker",
+      "date": "2026-12-05T07:20:40Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/065643425652bfe10c3d2e41d1398f8e0c0d3997",
       "project": "AniDash",
       "repo": "AniDash"
     },

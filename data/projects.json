@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-05T15:38:02+00:00",
+  "generated_at": "2026-12-06T15:39:47+00:00",
   "active_project": "AniDash",
   "projects": [
     {
@@ -13,12 +13,12 @@
       "stars": 33,
       "forks": 1,
       "issues": 1,
-      "pushed_at": "2026-12-05T08:11:43Z",
+      "pushed_at": "2026-12-06T07:47:09Z",
       "release": {
         "tag": "v4.1.5",
         "name": "AniDash v4.1.5",
         "published_at": "2026-12-05T07:46:02Z",
-        "downloads": 162,
+        "downloads": 443,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.5"
       },
       "commits": [
@@ -139,15 +139,15 @@
       "homepage": "https://zyloweb.vercel.app",
       "description": null,
       "language": "JavaScript",
-      "stars": 4,
-      "forks": 0,
+      "stars": 5,
+      "forks": 1,
       "issues": 1,
       "pushed_at": "2026-12-04T16:40:14Z",
       "release": {
         "tag": "v2.3.0",
         "name": "ZYLO v2.3.0",
         "published_at": "2026-12-04T16:40:15Z",
-        "downloads": 219,
+        "downloads": 343,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.0"
       },
       "commits": [

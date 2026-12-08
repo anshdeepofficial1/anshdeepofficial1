@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-06T15:39:47+00:00",
-  "active_project": "AniDash",
+  "generated_at": "2026-12-08T18:26:42+00:00",
+  "active_project": "AniDash-Website",
   "projects": [
     {
       "repo": "AniDash",
@@ -13,38 +13,38 @@
       "stars": 33,
       "forks": 1,
       "issues": 1,
-      "pushed_at": "2026-12-06T07:47:09Z",
+      "pushed_at": "2026-12-08T06:34:09Z",
       "release": {
-        "tag": "v4.1.5",
-        "name": "AniDash v4.1.5",
-        "published_at": "2026-12-05T07:46:02Z",
-        "downloads": 443,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.5"
+        "tag": "v4.1.7",
+        "name": "AniDash v4.1.7",
+        "published_at": "2026-12-08T07:01:27Z",
+        "downloads": 166,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.7"
       },
       "commits": [
+        {
+          "sha": "b2bafa6",
+          "message": "fix: restore AniList login and Hindi source matching",
+          "date": "2026-12-08T06:34:00Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/b2bafa600e04b68b49268c6d7598d24ca855bd6c"
+        },
+        {
+          "sha": "64622cf",
+          "message": "ci: automate multi-APK GitHub releases",
+          "date": "2026-12-07T16:59:35Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/64622cf0164e83445c14dc5a373db2a9f3aa3c68"
+        },
+        {
+          "sha": "8b83174",
+          "message": "fix Hindi extension discovery and AniList login recovery",
+          "date": "2026-12-07T16:33:16Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/8b83174843a7d2bc387327a37a3de582f7e416f2"
+        },
         {
           "sha": "2cf7946",
           "message": "fix: refresh MAL session before device pairing",
           "date": "2026-12-05T08:11:39Z",
           "url": "https://github.com/anshdeepofficial1/AniDash/commit/2cf79461da081f836eaaf5b56f47af84e7876e1d"
-        },
-        {
-          "sha": "0656434",
-          "message": "fix: avoid unsupported snackbar type in source picker",
-          "date": "2026-12-05T07:20:40Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/065643425652bfe10c3d2e41d1398f8e0c0d3997"
-        },
-        {
-          "sha": "e56655e",
-          "message": "fix: use supported snackbar status for source match warnings",
-          "date": "2026-12-05T07:12:39Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/e56655ed9f930479e2c20013d90d00e5b01fb1e7"
-        },
-        {
-          "sha": "dab638d",
-          "message": "fix: keep source switching inside picker when match is missing",
-          "date": "2026-12-05T07:01:36Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/dab638d41cd7ff3c2918468aecb25ed24e7f4026"
         }
       ]
     },
@@ -58,12 +58,12 @@
       "stars": 3,
       "forks": 0,
       "issues": 1,
-      "pushed_at": "2026-12-03T16:36:25Z",
+      "pushed_at": "2026-12-07T16:55:07Z",
       "release": {
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 372,
+        "downloads": 377,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -141,14 +141,14 @@
       "language": "JavaScript",
       "stars": 5,
       "forks": 1,
-      "issues": 1,
-      "pushed_at": "2026-12-04T16:40:14Z",
+      "issues": 2,
+      "pushed_at": "2026-12-08T07:55:15Z",
       "release": {
-        "tag": "v2.3.0",
-        "name": "ZYLO v2.3.0",
-        "published_at": "2026-12-04T16:40:15Z",
-        "downloads": 343,
-        "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.0"
+        "tag": "v2.3.1",
+        "name": "ZYLO 2.3.1",
+        "published_at": "2026-12-08T07:55:16Z",
+        "downloads": 127,
+        "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
         {
@@ -310,9 +310,21 @@
       "stars": 0,
       "forks": 0,
       "issues": 11,
-      "pushed_at": "2026-12-05T08:04:08Z",
+      "pushed_at": "2026-12-08T08:13:21Z",
       "release": null,
       "commits": [
+        {
+          "sha": "451e225",
+          "message": "Automatically recover failed online streams",
+          "date": "2026-12-07T17:44:05Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/451e2256b1f5b006a7112f37614d36b7e63c98da"
+        },
+        {
+          "sha": "f81d71d",
+          "message": "Hindi source fixes, gateway Worker, MAL sync, TV fullscreen (#40)",
+          "date": "2026-12-07T12:32:28Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/f81d71dbecb69054c702b1b34839aada498771bd"
+        },
         {
           "sha": "8421cc3",
           "message": "Prevent carousel state feedback and duplicate event subscriptions",
@@ -324,18 +336,6 @@
           "message": "Fix Hindi player recovery and fullscreen without changing SUB/DUB",
           "date": "2026-11-30T12:12:20Z",
           "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/1795b609bcf71422be329c04012442c8a455f88a"
-        },
-        {
-          "sha": "5336ead",
-          "message": "Fix production Discover schedule loading and transparent web header",
-          "date": "2026-11-30T09:35:22Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/5336ead9ad1e0879c33db1a8b620e1dc14be17ff"
-        },
-        {
-          "sha": "326bb1e",
-          "message": "Merge pull request #35 from anshdeepofficial1/work/stall-fix",
-          "date": "2026-11-30T08:26:29Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/326bb1ea9dd1ebee4343a1432ab67e0bac17e48f"
         }
       ]
     },
@@ -459,20 +459,36 @@
   ],
   "recent_activity": [
     {
-      "sha": "2cf7946",
-      "message": "fix: refresh MAL session before device pairing",
-      "date": "2026-12-05T08:11:39Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/2cf79461da081f836eaaf5b56f47af84e7876e1d",
+      "sha": "b2bafa6",
+      "message": "fix: restore AniList login and Hindi source matching",
+      "date": "2026-12-08T06:34:00Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/b2bafa600e04b68b49268c6d7598d24ca855bd6c",
       "project": "AniDash",
       "repo": "AniDash"
     },
     {
-      "sha": "0656434",
-      "message": "fix: avoid unsupported snackbar type in source picker",
-      "date": "2026-12-05T07:20:40Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/065643425652bfe10c3d2e41d1398f8e0c0d3997",
+      "sha": "451e225",
+      "message": "Automatically recover failed online streams",
+      "date": "2026-12-07T17:44:05Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/451e2256b1f5b006a7112f37614d36b7e63c98da",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
+      "sha": "64622cf",
+      "message": "ci: automate multi-APK GitHub releases",
+      "date": "2026-12-07T16:59:35Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/64622cf0164e83445c14dc5a373db2a9f3aa3c68",
       "project": "AniDash",
       "repo": "AniDash"
+    },
+    {
+      "sha": "f81d71d",
+      "message": "Hindi source fixes, gateway Worker, MAL sync, TV fullscreen (#40)",
+      "date": "2026-12-07T12:32:28Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/f81d71dbecb69054c702b1b34839aada498771bd",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
     },
     {
       "sha": "e0e6a93",
@@ -481,22 +497,6 @@
       "url": "https://github.com/anshdeepofficial1/ZYLO/commit/e0e6a931f4430c410c1aed1b6e1f2bffd1485aa1",
       "project": "ZYLO",
       "repo": "ZYLO"
-    },
-    {
-      "sha": "8421cc3",
-      "message": "Prevent carousel state feedback and duplicate event subscriptions",
-      "date": "2026-11-30T19:54:29Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/8421cc312d8928841cc7b0af555bfd39e78d53ce",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
-      "sha": "1795b60",
-      "message": "Fix Hindi player recovery and fullscreen without changing SUB/DUB",
-      "date": "2026-11-30T12:12:20Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/1795b609bcf71422be329c04012442c8a455f88a",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
     },
     {
       "sha": "b3b5bd6",

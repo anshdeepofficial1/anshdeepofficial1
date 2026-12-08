@@ -16,36 +16,36 @@
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.16s" fill="freeze"/>
           <circle cx="34" cy="69" r="4" fill="#39d353"/>
           <text x="52" y="72" class="repo" font-size="9">AniDash</text>
-          <text x="145" y="72" class="bright" font-size="10">fix: refresh MAL session before device pairing</text>
-          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">2cf7946 · Dec 05</text>
+          <text x="145" y="72" class="bright" font-size="10">fix: restore AniList login and Hindi source matching</text>
+          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">b2bafa6 · Dec 08</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.27s" fill="freeze"/>
           <circle cx="34" cy="103" r="4" fill="#39d353"/>
-          <text x="52" y="106" class="repo" font-size="9">AniDash</text>
-          <text x="145" y="106" class="bright" font-size="10">fix: avoid unsupported snackbar type in source picker</text>
-          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">0656434 · Dec 05</text>
+          <text x="52" y="106" class="repo" font-size="9">AniDash Web</text>
+          <text x="145" y="106" class="bright" font-size="10">Automatically recover failed online streams</text>
+          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">451e225 · Dec 07</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.38s" fill="freeze"/>
           <circle cx="34" cy="137" r="4" fill="#39d353"/>
-          <text x="52" y="140" class="repo" font-size="9">ZYLO</text>
-          <text x="145" y="140" class="bright" font-size="10">docs: refresh ZYLO README for v2.2.9 and web platform</text>
-          <text x="808" y="140" text-anchor="end" class="muted" font-size="8">e0e6a93 · Dec 02</text>
+          <text x="52" y="140" class="repo" font-size="9">AniDash</text>
+          <text x="145" y="140" class="bright" font-size="10">ci: automate multi-APK GitHub releases</text>
+          <text x="808" y="140" text-anchor="end" class="muted" font-size="8">64622cf · Dec 07</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.49s" fill="freeze"/>
           <circle cx="34" cy="171" r="4" fill="#39d353"/>
           <text x="52" y="174" class="repo" font-size="9">AniDash Web</text>
-          <text x="145" y="174" class="bright" font-size="10">Prevent carousel state feedback and duplicate event subscriptions</text>
-          <text x="808" y="174" text-anchor="end" class="muted" font-size="8">8421cc3 · Nov 30</text>
+          <text x="145" y="174" class="bright" font-size="10">Hindi source fixes, gateway Worker, MAL sync, TV fullscreen (#40)</text>
+          <text x="808" y="174" text-anchor="end" class="muted" font-size="8">f81d71d · Dec 07</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.60s" fill="freeze"/>
           <circle cx="34" cy="205" r="4" fill="#39d353"/>
-          <text x="52" y="208" class="repo" font-size="9">AniDash Web</text>
-          <text x="145" y="208" class="bright" font-size="10">Fix Hindi player recovery and fullscreen without changing SUB/DUB</text>
-          <text x="808" y="208" text-anchor="end" class="muted" font-size="8">1795b60 · Nov 30</text>
+          <text x="52" y="208" class="repo" font-size="9">ZYLO</text>
+          <text x="145" y="208" class="bright" font-size="10">docs: refresh ZYLO README for v2.2.9 and web platform</text>
+          <text x="808" y="208" text-anchor="end" class="muted" font-size="8">e0e6a93 · Dec 02</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.71s" fill="freeze"/>

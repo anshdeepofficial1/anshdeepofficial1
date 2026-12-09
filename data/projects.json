@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-08T18:26:42+00:00",
-  "active_project": "AniDash-Website",
+  "generated_at": "2026-12-09T20:59:07+00:00",
+  "active_project": "AniDash",
   "projects": [
     {
       "repo": "AniDash",
@@ -13,12 +13,12 @@
       "stars": 33,
       "forks": 1,
       "issues": 1,
-      "pushed_at": "2026-12-08T06:34:09Z",
+      "pushed_at": "2026-12-09T11:40:16Z",
       "release": {
         "tag": "v4.1.7",
         "name": "AniDash v4.1.7",
         "published_at": "2026-12-08T07:01:27Z",
-        "downloads": 166,
+        "downloads": 406,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.7"
       },
       "commits": [
@@ -63,7 +63,7 @@
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 377,
+        "downloads": 381,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -147,7 +147,7 @@
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 127,
+        "downloads": 287,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
@@ -309,33 +309,33 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "issues": 11,
-      "pushed_at": "2026-12-08T08:13:21Z",
+      "issues": 10,
+      "pushed_at": "2026-12-09T10:41:06Z",
       "release": null,
       "commits": [
+        {
+          "sha": "7c6003b",
+          "message": "Playback resilience: auto-retry, short dead-server hiding, empty-playlist fallback (#43)",
+          "date": "2026-12-09T10:41:05Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/7c6003b4db8c36eb459570e1b082e82411e18b97"
+        },
+        {
+          "sha": "fd2d40a",
+          "message": "Media Worker: sign segments on rotating CDN hosts (fixes levelEmptyError) (#42)",
+          "date": "2026-12-09T06:41:54Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/fd2d40ae912a5775f48324bb956d04868dd7f0a8"
+        },
+        {
+          "sha": "a72c2e2",
+          "message": "Fix AniList failures, Dr. Stone New World Hindi, TV player size, next-episode countdown (#41)",
+          "date": "2026-12-09T06:10:58Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/a72c2e2492838a8209211145f19b98d7b3cadf11"
+        },
         {
           "sha": "451e225",
           "message": "Automatically recover failed online streams",
           "date": "2026-12-07T17:44:05Z",
           "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/451e2256b1f5b006a7112f37614d36b7e63c98da"
-        },
-        {
-          "sha": "f81d71d",
-          "message": "Hindi source fixes, gateway Worker, MAL sync, TV fullscreen (#40)",
-          "date": "2026-12-07T12:32:28Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/f81d71dbecb69054c702b1b34839aada498771bd"
-        },
-        {
-          "sha": "8421cc3",
-          "message": "Prevent carousel state feedback and duplicate event subscriptions",
-          "date": "2026-11-30T19:54:29Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/8421cc312d8928841cc7b0af555bfd39e78d53ce"
-        },
-        {
-          "sha": "1795b60",
-          "message": "Fix Hindi player recovery and fullscreen without changing SUB/DUB",
-          "date": "2026-11-30T12:12:20Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/1795b609bcf71422be329c04012442c8a455f88a"
         }
       ]
     },
@@ -459,6 +459,22 @@
   ],
   "recent_activity": [
     {
+      "sha": "7c6003b",
+      "message": "Playback resilience: auto-retry, short dead-server hiding, empty-playlist fallback (#43)",
+      "date": "2026-12-09T10:41:05Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/7c6003b4db8c36eb459570e1b082e82411e18b97",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
+      "sha": "fd2d40a",
+      "message": "Media Worker: sign segments on rotating CDN hosts (fixes levelEmptyError) (#42)",
+      "date": "2026-12-09T06:41:54Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/fd2d40ae912a5775f48324bb956d04868dd7f0a8",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
       "sha": "b2bafa6",
       "message": "fix: restore AniList login and Hindi source matching",
       "date": "2026-12-08T06:34:00Z",
@@ -467,28 +483,12 @@
       "repo": "AniDash"
     },
     {
-      "sha": "451e225",
-      "message": "Automatically recover failed online streams",
-      "date": "2026-12-07T17:44:05Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/451e2256b1f5b006a7112f37614d36b7e63c98da",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
       "sha": "64622cf",
       "message": "ci: automate multi-APK GitHub releases",
       "date": "2026-12-07T16:59:35Z",
       "url": "https://github.com/anshdeepofficial1/AniDash/commit/64622cf0164e83445c14dc5a373db2a9f3aa3c68",
       "project": "AniDash",
       "repo": "AniDash"
-    },
-    {
-      "sha": "f81d71d",
-      "message": "Hindi source fixes, gateway Worker, MAL sync, TV fullscreen (#40)",
-      "date": "2026-12-07T12:32:28Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/f81d71dbecb69054c702b1b34839aada498771bd",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
     },
     {
       "sha": "e0e6a93",

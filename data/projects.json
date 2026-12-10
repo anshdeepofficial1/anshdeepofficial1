@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-09T20:59:07+00:00",
-  "active_project": "AniDash",
+  "generated_at": "2026-12-10T22:45:06+00:00",
+  "active_project": "NOVA",
   "projects": [
     {
       "repo": "AniDash",
@@ -10,15 +10,15 @@
       "homepage": "https://anidashweb.vercel.app",
       "description": "AniDash – Open-source anime streaming, tracking, manga and offline download app for Android.",
       "language": "Dart",
-      "stars": 33,
+      "stars": 34,
       "forks": 1,
-      "issues": 1,
-      "pushed_at": "2026-12-09T11:40:16Z",
+      "issues": 3,
+      "pushed_at": "2026-12-10T03:18:37Z",
       "release": {
         "tag": "v4.1.7",
         "name": "AniDash v4.1.7",
         "published_at": "2026-12-08T07:01:27Z",
-        "downloads": 406,
+        "downloads": 590,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.7"
       },
       "commits": [
@@ -63,7 +63,7 @@
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 381,
+        "downloads": 394,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -147,7 +147,7 @@
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 287,
+        "downloads": 358,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
@@ -186,8 +186,8 @@
       "language": "Shell",
       "stars": 0,
       "forks": 0,
-      "issues": 10,
-      "pushed_at": "2026-12-03T04:25:48Z",
+      "issues": 11,
+      "pushed_at": "2026-12-10T03:53:57Z",
       "release": null,
       "commits": [
         {

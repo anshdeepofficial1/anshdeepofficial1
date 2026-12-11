@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-10T22:45:06+00:00",
-  "active_project": "NOVA",
+  "generated_at": "2026-12-11T23:30:39+00:00",
+  "active_project": "AniDash",
   "projects": [
     {
       "repo": "AniDash",
@@ -13,12 +13,12 @@
       "stars": 34,
       "forks": 1,
       "issues": 3,
-      "pushed_at": "2026-12-10T03:18:37Z",
+      "pushed_at": "2026-12-11T15:22:13Z",
       "release": {
         "tag": "v4.1.7",
         "name": "AniDash v4.1.7",
         "published_at": "2026-12-08T07:01:27Z",
-        "downloads": 590,
+        "downloads": 705,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.7"
       },
       "commits": [
@@ -63,7 +63,7 @@
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 394,
+        "downloads": 403,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -147,7 +147,7 @@
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 358,
+        "downloads": 440,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [

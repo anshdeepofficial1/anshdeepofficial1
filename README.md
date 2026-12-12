@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://anshdeepofficial1.vercel.app/"><img src="https://raw.githubusercontent.com/anshdeepofficial1/Portfolio/main/public/as-logo-white.png" width="100" alt="AS — Anshdeep Singh" /></a>
+<a href="https://anshdeepofficial1.tech/"><img src="https://raw.githubusercontent.com/anshdeepofficial1/Portfolio/main/public/as-logo-white.png" width="100" alt="AS — Anshdeep Singh" /></a>
 
 # Anshdeep Singh
 
@@ -8,7 +8,7 @@
 
 Software development · Data science · Digital creation
 
-[**Portfolio ↗**](https://anshdeepofficial1.vercel.app/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/anshdeepofficial1/) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/anshdeepofficial1/)
+[**Portfolio ↗**](https://anshdeepofficial1.tech/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/anshdeepofficial1/) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/anshdeepofficial1/)
 
 </div>
 
@@ -28,7 +28,7 @@ Software development · Data science · Digital creation
 
 **Also building:** [Pitchcraft](https://github.com/anshdeepofficial1/Pitchcraft) · [DarkAnimeWalls](https://github.com/anshdeepofficial1/darkanimewalls) · [ZMB](https://github.com/anshdeepofficial1/ZMB) · [SocialBoost Android](https://github.com/anshdeepofficial1/SocialBoost-APP)
 
-[All repositories ↗](https://github.com/anshdeepofficial1?tab=repositories) · [Full project directory](https://anshdeepofficial1.vercel.app/work)
+[All repositories ↗](https://github.com/anshdeepofficial1?tab=repositories) · [Full project directory](https://anshdeepofficial1.tech/work)
 
 ## 02 — Contribution activity
 
@@ -69,7 +69,7 @@ Software development · Data science · Digital creation
 
 I’m Anshdeep Singh (anshdeepofficial1), a software developer, independent video editor and BCA Data Science student. I build mobile applications, full-stack web products and experimental systems, bringing together thoughtful interfaces, reliable engineering and practical automation.
 
-[Official biography](https://anshdeepofficial1.vercel.app/about) · [Video editing portfolio](https://anshdeepofficial1.vercel.app/editing)
+[Official biography](https://anshdeepofficial1.tech/about) · [Video editing portfolio](https://anshdeepofficial1.tech/editing)
 
 **Education:** BCA (Hons. with Research) in Data Science · Chandigarh University  
 **Focus:** Application development · Systems engineering · Automation  
@@ -80,6 +80,6 @@ I’m Anshdeep Singh (anshdeepofficial1), a software developer, independent vide
 
 <div align="center">
 
-[**Explore my portfolio ↗**](https://anshdeepofficial1.vercel.app/) &nbsp; / &nbsp; [Contact](https://anshdeepofficial1.vercel.app/contact)
+[**Explore my portfolio ↗**](https://anshdeepofficial1.tech/) &nbsp; / &nbsp; [Contact](https://anshdeepofficial1.tech/contact)
 
 </div>

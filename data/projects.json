@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-12T22:10:59+00:00",
-  "active_project": "Copy-Cloud",
+  "generated_at": "2026-12-13T21:36:53+00:00",
+  "active_project": "AniDash-Website",
   "projects": [
     {
       "repo": "AniDash",
@@ -13,15 +13,27 @@
       "stars": 35,
       "forks": 1,
       "issues": 3,
-      "pushed_at": "2026-12-12T16:44:33Z",
+      "pushed_at": "2026-12-13T15:11:04Z",
       "release": {
-        "tag": "v4.1.8",
-        "name": "AniDash v4.1.8",
-        "published_at": "2026-12-12T13:05:12Z",
-        "downloads": 195,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.8"
+        "tag": "v4.1.9",
+        "name": "AniDash v4.1.9",
+        "published_at": "2026-12-13T15:04:14Z",
+        "downloads": 124,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.9"
       },
       "commits": [
+        {
+          "sha": "ab7712f",
+          "message": "fix Hindi extension playback and manga source switching",
+          "date": "2026-12-13T14:34:39Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/ab7712f51ff2972910f498194251c2706b3a4a65"
+        },
+        {
+          "sha": "b60db78",
+          "message": "fix MAL callback and extension repository validation",
+          "date": "2026-12-13T14:18:04Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/b60db78f9445260f00f79621eaa701159cd2e80e"
+        },
         {
           "sha": "9f04198",
           "message": "docs: update portfolio URL to anshdeepofficial1.tech",
@@ -33,18 +45,6 @@
           "message": "chore: organize developer docs and remove generated Gradle report (#96)",
           "date": "2026-12-12T13:12:29Z",
           "url": "https://github.com/anshdeepofficial1/AniDash/commit/42852429fdead19e27884c236a1963af7f08b0b3"
-        },
-        {
-          "sha": "978c329",
-          "message": "remove rewind and improve Hindi source matching",
-          "date": "2026-12-12T12:34:30Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/978c329a115254d212223e859f7eb9201874dd41"
-        },
-        {
-          "sha": "1d20904",
-          "message": "fix: pass runtime to list episode view",
-          "date": "2026-12-12T12:19:12Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/1d209047dba15f11f516642cfe4715a2d4997a79"
         }
       ]
     },
@@ -63,7 +63,7 @@
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 413,
+        "downloads": 416,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -147,7 +147,7 @@
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 505,
+        "downloads": 566,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
@@ -310,32 +310,32 @@
       "stars": 0,
       "forks": 0,
       "issues": 10,
-      "pushed_at": "2026-12-12T16:44:34Z",
+      "pushed_at": "2026-12-13T18:04:15Z",
       "release": null,
       "commits": [
         {
-          "sha": "4442eb2",
-          "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-          "date": "2026-12-12T16:44:34Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/4442eb297b75fec3d2705ac7a2793f67fd76f654"
+          "sha": "215d6bf",
+          "message": "Media Worker /health reports deployed version (#49)",
+          "date": "2026-12-13T18:04:15Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/215d6bfbb674a3319e1fc2843bfcf6ade71c143d"
         },
         {
-          "sha": "323be46",
-          "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-          "date": "2026-12-12T16:44:32Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/323be462625fefbc753d6b94ba226f60e1375890"
+          "sha": "d6f7756",
+          "message": "Health check timeout option; allow api/justanime 30 s (#48)",
+          "date": "2026-12-13T17:57:35Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/d6f7756f8043cc0d436deb27179f6e2f347a4cf2"
         },
         {
-          "sha": "2704900",
-          "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-          "date": "2026-12-12T16:44:28Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/2704900ecd113deb399223f7eea44b4eb58da289"
+          "sha": "4a3fc21",
+          "message": "Fix deploy: fold provider health into justanime, enforce 12-function limit (#47)",
+          "date": "2026-12-13T17:48:04Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/4a3fc213139d7e12a33e7d7436ee9345def74fe9"
         },
         {
-          "sha": "7c6003b",
-          "message": "Playback resilience: auto-retry, short dead-server hiding, empty-playlist fallback (#43)",
-          "date": "2026-12-09T10:41:05Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/7c6003b4db8c36eb459570e1b082e82411e18b97"
+          "sha": "49e4eb1",
+          "message": "Add /api/provider-health diagnostic endpoint (#46)",
+          "date": "2026-12-13T17:43:12Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/49e4eb127eaa92d9e7c1ee298ae0fe4080c61cd8"
         }
       ]
     },
@@ -459,6 +459,38 @@
   ],
   "recent_activity": [
     {
+      "sha": "215d6bf",
+      "message": "Media Worker /health reports deployed version (#49)",
+      "date": "2026-12-13T18:04:15Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/215d6bfbb674a3319e1fc2843bfcf6ade71c143d",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
+      "sha": "d6f7756",
+      "message": "Health check timeout option; allow api/justanime 30 s (#48)",
+      "date": "2026-12-13T17:57:35Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/d6f7756f8043cc0d436deb27179f6e2f347a4cf2",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
+      "sha": "ab7712f",
+      "message": "fix Hindi extension playback and manga source switching",
+      "date": "2026-12-13T14:34:39Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/ab7712f51ff2972910f498194251c2706b3a4a65",
+      "project": "AniDash",
+      "repo": "AniDash"
+    },
+    {
+      "sha": "b60db78",
+      "message": "fix MAL callback and extension repository validation",
+      "date": "2026-12-13T14:18:04Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/b60db78f9445260f00f79621eaa701159cd2e80e",
+      "project": "AniDash",
+      "repo": "AniDash"
+    },
+    {
       "sha": "2efe254",
       "message": "docs: update portfolio URL to anshdeepofficial1.tech",
       "date": "2026-12-12T16:44:36Z",
@@ -467,44 +499,12 @@
       "repo": "Copy-Cloud"
     },
     {
-      "sha": "4442eb2",
-      "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-      "date": "2026-12-12T16:44:34Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/4442eb297b75fec3d2705ac7a2793f67fd76f654",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
-      "sha": "9f04198",
-      "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-      "date": "2026-12-12T16:44:32Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/9f0419882ef79b4e9c671d4e1cb6c1b3a9833063",
-      "project": "AniDash",
-      "repo": "AniDash"
-    },
-    {
-      "sha": "323be46",
-      "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-      "date": "2026-12-12T16:44:32Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/323be462625fefbc753d6b94ba226f60e1375890",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
       "sha": "8cc4d3a",
       "message": "docs: update portfolio URL to anshdeepofficial1.tech",
       "date": "2026-12-12T16:44:30Z",
       "url": "https://github.com/anshdeepofficial1/Copy-Cloud/commit/8cc4d3a7de232f3264a7a4f3d38169ea3eb01473",
       "project": "Copy Cloud",
       "repo": "Copy-Cloud"
-    },
-    {
-      "sha": "b4059ad",
-      "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-      "date": "2026-12-12T16:44:22Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/b4059ad61ec7d50906afc74882a77ff5ae779ccf",
-      "project": "VYBE",
-      "repo": "VYBE"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-15T01:44:02+00:00",
+  "generated_at": "2026-12-16T02:20:07+00:00",
   "active_project": "VYBE",
   "projects": [
     {
@@ -13,15 +13,21 @@
       "stars": 35,
       "forks": 2,
       "issues": 4,
-      "pushed_at": "2026-12-14T14:28:31Z",
+      "pushed_at": "2026-12-15T14:08:21Z",
       "release": {
-        "tag": "v4.1.9",
-        "name": "AniDash v4.1.9",
-        "published_at": "2026-12-13T15:04:14Z",
-        "downloads": 392,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.1.9"
+        "tag": "v4.2.0",
+        "name": "AniDash v4.2.0",
+        "published_at": "2026-12-15T08:24:01Z",
+        "downloads": 239,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.0"
       },
       "commits": [
+        {
+          "sha": "5d37976",
+          "message": "fix Hindi sources, extensions, audio downloads, and manga repositories",
+          "date": "2026-12-15T07:51:43Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/5d37976a7dd5160957c9b53466b0df27f7e2d0e1"
+        },
         {
           "sha": "ab7712f",
           "message": "fix Hindi extension playback and manga source switching",
@@ -39,12 +45,6 @@
           "message": "docs: update portfolio URL to anshdeepofficial1.tech",
           "date": "2026-12-12T16:44:32Z",
           "url": "https://github.com/anshdeepofficial1/AniDash/commit/9f0419882ef79b4e9c671d4e1cb6c1b3a9833063"
-        },
-        {
-          "sha": "4285242",
-          "message": "chore: organize developer docs and remove generated Gradle report (#96)",
-          "date": "2026-12-12T13:12:29Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/42852429fdead19e27884c236a1963af7f08b0b3"
         }
       ]
     },
@@ -57,13 +57,13 @@
       "language": "Kotlin",
       "stars": 3,
       "forks": 0,
-      "issues": 0,
-      "pushed_at": "2026-12-14T16:27:36Z",
+      "issues": 1,
+      "pushed_at": "2026-12-15T16:44:16Z",
       "release": {
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
         "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 417,
+        "downloads": 419,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
       },
       "commits": [
@@ -140,14 +140,14 @@
       "description": null,
       "language": "JavaScript",
       "stars": 6,
-      "forks": 1,
+      "forks": 2,
       "issues": 2,
       "pushed_at": "2026-12-12T16:44:21Z",
       "release": {
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 623,
+        "downloads": 667,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
@@ -309,10 +309,16 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "issues": 12,
-      "pushed_at": "2026-12-14T05:40:53Z",
+      "issues": 11,
+      "pushed_at": "2026-12-15T09:33:36Z",
       "release": null,
       "commits": [
+        {
+          "sha": "a01b547",
+          "message": "Rank servers by reliability, remember last working server, single episode title, mid-episode recovery (#52)",
+          "date": "2026-12-15T09:33:36Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/a01b547c69fd3fdfe5066f3350e47e660bfa9ecc"
+        },
         {
           "sha": "215d6bf",
           "message": "Media Worker /health reports deployed version (#49)",
@@ -330,12 +336,6 @@
           "message": "Fix deploy: fold provider health into justanime, enforce 12-function limit (#47)",
           "date": "2026-12-13T17:48:04Z",
           "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/4a3fc213139d7e12a33e7d7436ee9345def74fe9"
-        },
-        {
-          "sha": "49e4eb1",
-          "message": "Add /api/provider-health diagnostic endpoint (#46)",
-          "date": "2026-12-13T17:43:12Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/49e4eb127eaa92d9e7c1ee298ae0fe4080c61cd8"
         }
       ]
     },
@@ -459,6 +459,22 @@
   ],
   "recent_activity": [
     {
+      "sha": "a01b547",
+      "message": "Rank servers by reliability, remember last working server, single episode title, mid-episode recovery (#52)",
+      "date": "2026-12-15T09:33:36Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/a01b547c69fd3fdfe5066f3350e47e660bfa9ecc",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
+      "sha": "5d37976",
+      "message": "fix Hindi sources, extensions, audio downloads, and manga repositories",
+      "date": "2026-12-15T07:51:43Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/5d37976a7dd5160957c9b53466b0df27f7e2d0e1",
+      "project": "AniDash",
+      "repo": "AniDash"
+    },
+    {
       "sha": "215d6bf",
       "message": "Media Worker /health reports deployed version (#49)",
       "date": "2026-12-13T18:04:15Z",
@@ -467,26 +483,10 @@
       "repo": "AniDash-Website"
     },
     {
-      "sha": "d6f7756",
-      "message": "Health check timeout option; allow api/justanime 30 s (#48)",
-      "date": "2026-12-13T17:57:35Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/d6f7756f8043cc0d436deb27179f6e2f347a4cf2",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
       "sha": "ab7712f",
       "message": "fix Hindi extension playback and manga source switching",
       "date": "2026-12-13T14:34:39Z",
       "url": "https://github.com/anshdeepofficial1/AniDash/commit/ab7712f51ff2972910f498194251c2706b3a4a65",
-      "project": "AniDash",
-      "repo": "AniDash"
-    },
-    {
-      "sha": "b60db78",
-      "message": "fix MAL callback and extension repository validation",
-      "date": "2026-12-13T14:18:04Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/b60db78f9445260f00f79621eaa701159cd2e80e",
       "project": "AniDash",
       "repo": "AniDash"
     },

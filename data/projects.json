@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-16T02:20:07+00:00",
+  "generated_at": "2026-12-16T17:14:32+00:00",
   "active_project": "VYBE",
   "projects": [
     {
@@ -13,12 +13,12 @@
       "stars": 35,
       "forks": 2,
       "issues": 4,
-      "pushed_at": "2026-12-15T14:08:21Z",
+      "pushed_at": "2026-12-16T08:41:31Z",
       "release": {
         "tag": "v4.2.0",
         "name": "AniDash v4.2.0",
         "published_at": "2026-12-15T08:24:01Z",
-        "downloads": 239,
+        "downloads": 368,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.0"
       },
       "commits": [
@@ -58,7 +58,7 @@
       "stars": 3,
       "forks": 0,
       "issues": 1,
-      "pushed_at": "2026-12-15T16:44:16Z",
+      "pushed_at": "2026-12-16T16:50:22Z",
       "release": {
         "tag": "v0.14.1",
         "name": "VYBE 0.14.1",
@@ -68,28 +68,28 @@
       },
       "commits": [
         {
-          "sha": "b4059ad",
-          "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-          "date": "2026-12-12T16:44:22Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/b4059ad61ec7d50906afc74882a77ff5ae779ccf"
+          "sha": "b757dfd",
+          "message": "design(website): replace relaunch template with Material 3 Expressive countdown layout",
+          "date": "2026-12-16T04:26:31Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/b757dfd30a8f5fcbda9675367899cef40087ae41"
         },
         {
-          "sha": "3b3e85b",
-          "message": "Link public project to official developer profile",
-          "date": "2026-11-15T13:36:42Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/3b3e85b7368b42a091c6bbfa3802afe6a36771aa"
+          "sha": "ff78835",
+          "message": "fix(website): remove overlay countdown, preserve only standalone launch page",
+          "date": "2026-12-16T04:24:15Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/ff78835096a6a25a6bb858845e8e7855a846c45d"
         },
         {
-          "sha": "a33e963",
-          "message": "Redesign VYBE Tune with UNSLOP listening-room design",
-          "date": "2026-11-12T06:07:44Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/a33e9631c7ed2295af91537fdc5034ff69529fd2"
+          "sha": "875d187",
+          "message": "feat(website): send 404.html to standalone relaunch countdown before launch",
+          "date": "2026-12-16T04:24:07Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/875d1877d014ec873931ac2c26ea913db794c9f4"
         },
         {
-          "sha": "2ab021c",
-          "message": "chore(deps): bump the gradle-dependencies group with 2 updates (#26)",
-          "date": "2026-10-24T07:18:16Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/2ab021cec43f89ae5457eeeec97287382d9e4ae8"
+          "sha": "6dd0f5e",
+          "message": "feat(website): send terms.html to standalone relaunch countdown before launch",
+          "date": "2026-12-16T04:24:05Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/6dd0f5e66a239bfcf8860f4e7295f271a9333d66"
         }
       ]
     },
@@ -147,7 +147,7 @@
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 667,
+        "downloads": 693,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
@@ -310,9 +310,21 @@
       "stars": 0,
       "forks": 0,
       "issues": 11,
-      "pushed_at": "2026-12-15T09:33:36Z",
+      "pushed_at": "2026-12-16T08:18:13Z",
       "release": null,
       "commits": [
+        {
+          "sha": "703ee97",
+          "message": "Retry the current filler page when Jikan fails (#54)",
+          "date": "2026-12-16T08:18:13Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/703ee97380d0d4758edea4b8f343c0bd6c970388"
+        },
+        {
+          "sha": "c6d4557",
+          "message": "Filler episode highlighting and skip prompt; stop mid-play restarts; playback event log (#53)",
+          "date": "2026-12-16T07:51:02Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/c6d4557b20b7f49cfaa8a5e0456b1086bae68afd"
+        },
         {
           "sha": "a01b547",
           "message": "Rank servers by reliability, remember last working server, single episode title, mid-episode recovery (#52)",
@@ -324,18 +336,6 @@
           "message": "Media Worker /health reports deployed version (#49)",
           "date": "2026-12-13T18:04:15Z",
           "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/215d6bfbb674a3319e1fc2843bfcf6ade71c143d"
-        },
-        {
-          "sha": "d6f7756",
-          "message": "Health check timeout option; allow api/justanime 30 s (#48)",
-          "date": "2026-12-13T17:57:35Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/d6f7756f8043cc0d436deb27179f6e2f347a4cf2"
-        },
-        {
-          "sha": "4a3fc21",
-          "message": "Fix deploy: fold provider health into justanime, enforce 12-function limit (#47)",
-          "date": "2026-12-13T17:48:04Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/4a3fc213139d7e12a33e7d7436ee9345def74fe9"
         }
       ]
     },
@@ -459,12 +459,36 @@
   ],
   "recent_activity": [
     {
-      "sha": "a01b547",
-      "message": "Rank servers by reliability, remember last working server, single episode title, mid-episode recovery (#52)",
-      "date": "2026-12-15T09:33:36Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/a01b547c69fd3fdfe5066f3350e47e660bfa9ecc",
+      "sha": "703ee97",
+      "message": "Retry the current filler page when Jikan fails (#54)",
+      "date": "2026-12-16T08:18:13Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/703ee97380d0d4758edea4b8f343c0bd6c970388",
       "project": "AniDash Web",
       "repo": "AniDash-Website"
+    },
+    {
+      "sha": "c6d4557",
+      "message": "Filler episode highlighting and skip prompt; stop mid-play restarts; playback event log (#53)",
+      "date": "2026-12-16T07:51:02Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/c6d4557b20b7f49cfaa8a5e0456b1086bae68afd",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
+      "sha": "b757dfd",
+      "message": "design(website): replace relaunch template with Material 3 Expressive countdown layout",
+      "date": "2026-12-16T04:26:31Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/b757dfd30a8f5fcbda9675367899cef40087ae41",
+      "project": "VYBE",
+      "repo": "VYBE"
+    },
+    {
+      "sha": "ff78835",
+      "message": "fix(website): remove overlay countdown, preserve only standalone launch page",
+      "date": "2026-12-16T04:24:15Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/ff78835096a6a25a6bb858845e8e7855a846c45d",
+      "project": "VYBE",
+      "repo": "VYBE"
     },
     {
       "sha": "5d37976",
@@ -475,36 +499,12 @@
       "repo": "AniDash"
     },
     {
-      "sha": "215d6bf",
-      "message": "Media Worker /health reports deployed version (#49)",
-      "date": "2026-12-13T18:04:15Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/215d6bfbb674a3319e1fc2843bfcf6ade71c143d",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
       "sha": "ab7712f",
       "message": "fix Hindi extension playback and manga source switching",
       "date": "2026-12-13T14:34:39Z",
       "url": "https://github.com/anshdeepofficial1/AniDash/commit/ab7712f51ff2972910f498194251c2706b3a4a65",
       "project": "AniDash",
       "repo": "AniDash"
-    },
-    {
-      "sha": "2efe254",
-      "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-      "date": "2026-12-12T16:44:36Z",
-      "url": "https://github.com/anshdeepofficial1/Copy-Cloud/commit/2efe254c1c462e68556335c73f6aaca10c84f43a",
-      "project": "Copy Cloud",
-      "repo": "Copy-Cloud"
-    },
-    {
-      "sha": "8cc4d3a",
-      "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-      "date": "2026-12-12T16:44:30Z",
-      "url": "https://github.com/anshdeepofficial1/Copy-Cloud/commit/8cc4d3a7de232f3264a7a4f3d38169ea3eb01473",
-      "project": "Copy Cloud",
-      "repo": "Copy-Cloud"
     }
   ]
 }

@@ -16,43 +16,43 @@
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.16s" fill="freeze"/>
           <circle cx="34" cy="69" r="4" fill="#39d353"/>
           <text x="52" y="72" class="repo" font-size="9">AniDash Web</text>
-          <text x="145" y="72" class="bright" font-size="10">Rank servers by reliability, remember last working server, single episo…</text>
-          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">a01b547 · Dec 15</text>
+          <text x="145" y="72" class="bright" font-size="10">Retry the current filler page when Jikan fails (#54)</text>
+          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">703ee97 · Dec 16</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.27s" fill="freeze"/>
           <circle cx="34" cy="103" r="4" fill="#39d353"/>
-          <text x="52" y="106" class="repo" font-size="9">AniDash</text>
-          <text x="145" y="106" class="bright" font-size="10">fix Hindi sources, extensions, audio downloads, and manga repositories</text>
-          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">5d37976 · Dec 15</text>
+          <text x="52" y="106" class="repo" font-size="9">AniDash Web</text>
+          <text x="145" y="106" class="bright" font-size="10">Filler episode highlighting and skip prompt; stop mid-play restarts; pl…</text>
+          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">c6d4557 · Dec 16</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.38s" fill="freeze"/>
           <circle cx="34" cy="137" r="4" fill="#39d353"/>
-          <text x="52" y="140" class="repo" font-size="9">AniDash Web</text>
-          <text x="145" y="140" class="bright" font-size="10">Media Worker /health reports deployed version (#49)</text>
-          <text x="808" y="140" text-anchor="end" class="muted" font-size="8">215d6bf · Dec 13</text>
+          <text x="52" y="140" class="repo" font-size="9">VYBE</text>
+          <text x="145" y="140" class="bright" font-size="10">design(website): replace relaunch template with Material 3 Expressive c…</text>
+          <text x="808" y="140" text-anchor="end" class="muted" font-size="8">b757dfd · Dec 16</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.49s" fill="freeze"/>
           <circle cx="34" cy="171" r="4" fill="#39d353"/>
-          <text x="52" y="174" class="repo" font-size="9">AniDash</text>
-          <text x="145" y="174" class="bright" font-size="10">fix Hindi extension playback and manga source switching</text>
-          <text x="808" y="174" text-anchor="end" class="muted" font-size="8">ab7712f · Dec 13</text>
+          <text x="52" y="174" class="repo" font-size="9">VYBE</text>
+          <text x="145" y="174" class="bright" font-size="10">fix(website): remove overlay countdown, preserve only standalone launch…</text>
+          <text x="808" y="174" text-anchor="end" class="muted" font-size="8">ff78835 · Dec 16</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.60s" fill="freeze"/>
           <circle cx="34" cy="205" r="4" fill="#39d353"/>
-          <text x="52" y="208" class="repo" font-size="9">Copy Cloud</text>
-          <text x="145" y="208" class="bright" font-size="10">docs: update portfolio URL to anshdeepofficial1.tech</text>
-          <text x="808" y="208" text-anchor="end" class="muted" font-size="8">2efe254 · Dec 12</text>
+          <text x="52" y="208" class="repo" font-size="9">AniDash</text>
+          <text x="145" y="208" class="bright" font-size="10">fix Hindi sources, extensions, audio downloads, and manga repositories</text>
+          <text x="808" y="208" text-anchor="end" class="muted" font-size="8">5d37976 · Dec 15</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.71s" fill="freeze"/>
           <circle cx="34" cy="239" r="4" fill="#39d353"/>
-          <text x="52" y="242" class="repo" font-size="9">Copy Cloud</text>
-          <text x="145" y="242" class="bright" font-size="10">docs: update portfolio URL to anshdeepofficial1.tech</text>
-          <text x="808" y="242" text-anchor="end" class="muted" font-size="8">8cc4d3a · Dec 12</text>
+          <text x="52" y="242" class="repo" font-size="9">AniDash</text>
+          <text x="145" y="242" class="bright" font-size="10">fix Hindi extension playback and manga source switching</text>
+          <text x="808" y="242" text-anchor="end" class="muted" font-size="8">ab7712f · Dec 13</text>
         </g>
 <text x="24" y="272" class="muted" font-size="9">showing a mixed timeline across the featured repositories</text>
 <rect x="808" y="260" width="8" height="14" rx="1" fill="#39d353"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>

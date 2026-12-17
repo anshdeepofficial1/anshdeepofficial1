@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-16T17:14:32+00:00",
+  "generated_at": "2026-12-17T13:05:02+00:00",
   "active_project": "VYBE",
   "projects": [
     {
@@ -12,13 +12,13 @@
       "language": "Dart",
       "stars": 35,
       "forks": 2,
-      "issues": 4,
-      "pushed_at": "2026-12-16T08:41:31Z",
+      "issues": 3,
+      "pushed_at": "2026-12-17T06:05:55Z",
       "release": {
         "tag": "v4.2.0",
         "name": "AniDash v4.2.0",
         "published_at": "2026-12-15T08:24:01Z",
-        "downloads": 368,
+        "downloads": 495,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.0"
       },
       "commits": [
@@ -57,39 +57,33 @@
       "language": "Kotlin",
       "stars": 3,
       "forks": 0,
-      "issues": 1,
-      "pushed_at": "2026-12-16T16:50:22Z",
+      "issues": 0,
+      "pushed_at": "2026-12-17T13:00:18Z",
       "release": {
-        "tag": "v0.14.1",
-        "name": "VYBE 0.14.1",
-        "published_at": "2026-10-22T17:33:50Z",
-        "downloads": 419,
-        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v0.14.1"
+        "tag": "v2.0.0",
+        "name": "v2.0.0",
+        "published_at": "2026-12-17T12:42:23Z",
+        "downloads": 2,
+        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.0"
       },
       "commits": [
         {
-          "sha": "b757dfd",
-          "message": "design(website): replace relaunch template with Material 3 Expressive countdown layout",
-          "date": "2026-12-16T04:26:31Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/b757dfd30a8f5fcbda9675367899cef40087ae41"
+          "sha": "a7773d1",
+          "message": "Use VYBE sponsor links in docs/FUNDING.yml",
+          "date": "2026-12-17T13:00:18Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/a7773d1ff1ea138ae62df4c6612cae74e7711371"
         },
         {
-          "sha": "ff78835",
-          "message": "fix(website): remove overlay countdown, preserve only standalone launch page",
-          "date": "2026-12-16T04:24:15Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/ff78835096a6a25a6bb858845e8e7855a846c45d"
+          "sha": "ab2fe42",
+          "message": "Use VYBE sponsor links in .github/FUNDING.yml",
+          "date": "2026-12-17T13:00:14Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/ab2fe421191e3ed0e9df6534f0c670a5b7033ac2"
         },
         {
-          "sha": "875d187",
-          "message": "feat(website): send 404.html to standalone relaunch countdown before launch",
-          "date": "2026-12-16T04:24:07Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/875d1877d014ec873931ac2c26ea913db794c9f4"
-        },
-        {
-          "sha": "6dd0f5e",
-          "message": "feat(website): send terms.html to standalone relaunch countdown before launch",
-          "date": "2026-12-16T04:24:05Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/6dd0f5e66a239bfcf8860f4e7295f271a9333d66"
+          "sha": "b8e1add",
+          "message": "VYBE 2.0.0 — Complete Redesign",
+          "date": "2026-12-17T12:41:22Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/b8e1add8202a5624a8e1627a4f22bf3538d231c3"
         }
       ]
     },
@@ -147,7 +141,7 @@
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 693,
+        "downloads": 740,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
@@ -187,7 +181,7 @@
       "stars": 0,
       "forks": 0,
       "issues": 11,
-      "pushed_at": "2026-12-12T16:44:20Z",
+      "pushed_at": "2026-12-17T03:54:28Z",
       "release": null,
       "commits": [
         {
@@ -459,6 +453,22 @@
   ],
   "recent_activity": [
     {
+      "sha": "a7773d1",
+      "message": "Use VYBE sponsor links in docs/FUNDING.yml",
+      "date": "2026-12-17T13:00:18Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/a7773d1ff1ea138ae62df4c6612cae74e7711371",
+      "project": "VYBE",
+      "repo": "VYBE"
+    },
+    {
+      "sha": "ab2fe42",
+      "message": "Use VYBE sponsor links in .github/FUNDING.yml",
+      "date": "2026-12-17T13:00:14Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/ab2fe421191e3ed0e9df6534f0c670a5b7033ac2",
+      "project": "VYBE",
+      "repo": "VYBE"
+    },
+    {
       "sha": "703ee97",
       "message": "Retry the current filler page when Jikan fails (#54)",
       "date": "2026-12-16T08:18:13Z",
@@ -473,22 +483,6 @@
       "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/c6d4557b20b7f49cfaa8a5e0456b1086bae68afd",
       "project": "AniDash Web",
       "repo": "AniDash-Website"
-    },
-    {
-      "sha": "b757dfd",
-      "message": "design(website): replace relaunch template with Material 3 Expressive countdown layout",
-      "date": "2026-12-16T04:26:31Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/b757dfd30a8f5fcbda9675367899cef40087ae41",
-      "project": "VYBE",
-      "repo": "VYBE"
-    },
-    {
-      "sha": "ff78835",
-      "message": "fix(website): remove overlay countdown, preserve only standalone launch page",
-      "date": "2026-12-16T04:24:15Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/ff78835096a6a25a6bb858845e8e7855a846c45d",
-      "project": "VYBE",
-      "repo": "VYBE"
     },
     {
       "sha": "5d37976",

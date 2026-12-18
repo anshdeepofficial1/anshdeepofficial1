@@ -16,15 +16,15 @@
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.16s" fill="freeze"/>
           <circle cx="34" cy="69" r="4" fill="#39d353"/>
           <text x="52" y="72" class="repo" font-size="9">VYBE</text>
-          <text x="145" y="72" class="bright" font-size="10">Use VYBE sponsor links in docs/FUNDING.yml</text>
-          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">a7773d1 · Dec 17</text>
+          <text x="145" y="72" class="bright" font-size="10">Configure clean CodeQL Java/Kotlin security scan</text>
+          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">e32cdfe · Dec 17</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.27s" fill="freeze"/>
           <circle cx="34" cy="103" r="4" fill="#39d353"/>
           <text x="52" y="106" class="repo" font-size="9">VYBE</text>
-          <text x="145" y="106" class="bright" font-size="10">Use VYBE sponsor links in .github/FUNDING.yml</text>
-          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">ab2fe42 · Dec 17</text>
+          <text x="145" y="106" class="bright" font-size="10">Make Android CI manual-only and skip flaky network tests</text>
+          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">26a5946 · Dec 17</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.38s" fill="freeze"/>

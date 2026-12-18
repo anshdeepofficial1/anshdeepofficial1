@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-17T13:05:02+00:00",
-  "active_project": "VYBE",
+  "generated_at": "2026-12-18T12:45:57+00:00",
+  "active_project": "AniDash",
   "projects": [
     {
       "repo": "AniDash",
@@ -12,13 +12,13 @@
       "language": "Dart",
       "stars": 35,
       "forks": 2,
-      "issues": 3,
-      "pushed_at": "2026-12-17T06:05:55Z",
+      "issues": 4,
+      "pushed_at": "2026-12-18T05:36:27Z",
       "release": {
         "tag": "v4.2.0",
         "name": "AniDash v4.2.0",
         "published_at": "2026-12-15T08:24:01Z",
-        "downloads": 495,
+        "downloads": 617,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.0"
       },
       "commits": [
@@ -58,15 +58,27 @@
       "stars": 3,
       "forks": 0,
       "issues": 0,
-      "pushed_at": "2026-12-17T13:00:18Z",
+      "pushed_at": "2026-12-17T13:11:39Z",
       "release": {
         "tag": "v2.0.0",
         "name": "v2.0.0",
         "published_at": "2026-12-17T12:42:23Z",
-        "downloads": 2,
+        "downloads": 30,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.0"
       },
       "commits": [
+        {
+          "sha": "e32cdfe",
+          "message": "Configure clean CodeQL Java/Kotlin security scan",
+          "date": "2026-12-17T13:11:39Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/e32cdfed24987806cb4395f57b040b6318d54cdf"
+        },
+        {
+          "sha": "26a5946",
+          "message": "Make Android CI manual-only and skip flaky network tests",
+          "date": "2026-12-17T13:06:13Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/26a59461d98c8a999dafcac37fe64ac9b157cb1c"
+        },
         {
           "sha": "a7773d1",
           "message": "Use VYBE sponsor links in docs/FUNDING.yml",
@@ -78,12 +90,6 @@
           "message": "Use VYBE sponsor links in .github/FUNDING.yml",
           "date": "2026-12-17T13:00:14Z",
           "url": "https://github.com/anshdeepofficial1/VYBE/commit/ab2fe421191e3ed0e9df6534f0c670a5b7033ac2"
-        },
-        {
-          "sha": "b8e1add",
-          "message": "VYBE 2.0.0 — Complete Redesign",
-          "date": "2026-12-17T12:41:22Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/b8e1add8202a5624a8e1627a4f22bf3538d231c3"
         }
       ]
     },
@@ -141,7 +147,7 @@
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 740,
+        "downloads": 786,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
@@ -453,18 +459,18 @@
   ],
   "recent_activity": [
     {
-      "sha": "a7773d1",
-      "message": "Use VYBE sponsor links in docs/FUNDING.yml",
-      "date": "2026-12-17T13:00:18Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/a7773d1ff1ea138ae62df4c6612cae74e7711371",
+      "sha": "e32cdfe",
+      "message": "Configure clean CodeQL Java/Kotlin security scan",
+      "date": "2026-12-17T13:11:39Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/e32cdfed24987806cb4395f57b040b6318d54cdf",
       "project": "VYBE",
       "repo": "VYBE"
     },
     {
-      "sha": "ab2fe42",
-      "message": "Use VYBE sponsor links in .github/FUNDING.yml",
-      "date": "2026-12-17T13:00:14Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/ab2fe421191e3ed0e9df6534f0c670a5b7033ac2",
+      "sha": "26a5946",
+      "message": "Make Android CI manual-only and skip flaky network tests",
+      "date": "2026-12-17T13:06:13Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/26a59461d98c8a999dafcac37fe64ac9b157cb1c",
       "project": "VYBE",
       "repo": "VYBE"
     },

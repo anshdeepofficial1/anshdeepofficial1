@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-20T12:16:41+00:00",
+  "generated_at": "2026-12-21T15:21:57+00:00",
   "active_project": "AniDash",
   "projects": [
     {
@@ -11,17 +11,23 @@
       "description": "AniDash – Open-source anime streaming, tracking, manga and offline download app for Android.",
       "language": "Dart",
       "stars": 36,
-      "forks": 3,
+      "forks": 2,
       "issues": 5,
-      "pushed_at": "2026-12-20T05:16:52Z",
+      "pushed_at": "2026-12-21T05:52:56Z",
       "release": {
-        "tag": "v4.2.0",
-        "name": "AniDash v4.2.0",
-        "published_at": "2026-12-15T08:24:01Z",
-        "downloads": 860,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.0"
+        "tag": "v4.2.1",
+        "name": "AniDash v4.2.1",
+        "published_at": "2026-12-21T05:25:28Z",
+        "downloads": 167,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.1"
       },
       "commits": [
+        {
+          "sha": "10a587b",
+          "message": "fix home search and downloaded playback",
+          "date": "2026-12-21T04:53:49Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/10a587bb414513ab87f5b9ef918c8ca50ffa8da8"
+        },
         {
           "sha": "5d37976",
           "message": "fix Hindi sources, extensions, audio downloads, and manga repositories",
@@ -39,12 +45,6 @@
           "message": "fix MAL callback and extension repository validation",
           "date": "2026-12-13T14:18:04Z",
           "url": "https://github.com/anshdeepofficial1/AniDash/commit/b60db78f9445260f00f79621eaa701159cd2e80e"
-        },
-        {
-          "sha": "9f04198",
-          "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-          "date": "2026-12-12T16:44:32Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/9f0419882ef79b4e9c671d4e1cb6c1b3a9833063"
         }
       ]
     },
@@ -63,7 +63,7 @@
         "tag": "v2.0.0",
         "name": "v2.0.0",
         "published_at": "2026-12-17T12:42:23Z",
-        "downloads": 41,
+        "downloads": 56,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.0"
       },
       "commits": [
@@ -147,7 +147,7 @@
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 897,
+        "downloads": 945,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
@@ -387,8 +387,8 @@
       "language": "Python",
       "stars": 0,
       "forks": 0,
-      "issues": 5,
-      "pushed_at": "2026-12-12T16:44:10Z",
+      "issues": 6,
+      "pushed_at": "2026-12-21T04:26:06Z",
       "release": null,
       "commits": [
         {
@@ -459,6 +459,14 @@
   ],
   "recent_activity": [
     {
+      "sha": "10a587b",
+      "message": "fix home search and downloaded playback",
+      "date": "2026-12-21T04:53:49Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/10a587bb414513ab87f5b9ef918c8ca50ffa8da8",
+      "project": "AniDash",
+      "repo": "AniDash"
+    },
+    {
       "sha": "e32cdfe",
       "message": "Configure clean CodeQL Java/Kotlin security scan",
       "date": "2026-12-17T13:11:39Z",
@@ -495,14 +503,6 @@
       "message": "fix Hindi sources, extensions, audio downloads, and manga repositories",
       "date": "2026-12-15T07:51:43Z",
       "url": "https://github.com/anshdeepofficial1/AniDash/commit/5d37976a7dd5160957c9b53466b0df27f7e2d0e1",
-      "project": "AniDash",
-      "repo": "AniDash"
-    },
-    {
-      "sha": "ab7712f",
-      "message": "fix Hindi extension playback and manga source switching",
-      "date": "2026-12-13T14:34:39Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/ab7712f51ff2972910f498194251c2706b3a4a65",
       "project": "AniDash",
       "repo": "AniDash"
     }

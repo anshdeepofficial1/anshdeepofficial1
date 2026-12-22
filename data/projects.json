@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-21T15:21:57+00:00",
-  "active_project": "AniDash",
+  "generated_at": "2026-12-22T14:00:30+00:00",
+  "active_project": "Pitchcraft",
   "projects": [
     {
       "repo": "AniDash",
@@ -13,15 +13,21 @@
       "stars": 36,
       "forks": 2,
       "issues": 5,
-      "pushed_at": "2026-12-21T05:52:56Z",
+      "pushed_at": "2026-12-22T10:29:47Z",
       "release": {
         "tag": "v4.2.1",
         "name": "AniDash v4.2.1",
         "published_at": "2026-12-21T05:25:28Z",
-        "downloads": 167,
+        "downloads": 364,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.1"
       },
       "commits": [
+        {
+          "sha": "234ae0f",
+          "message": "Fix wrong-season episodes and mid-playback freezes",
+          "date": "2026-12-22T10:29:36Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/234ae0f3b0ae94ebe386e8e27d2ac3bf1a2d30ef"
+        },
         {
           "sha": "10a587b",
           "message": "fix home search and downloaded playback",
@@ -39,12 +45,6 @@
           "message": "fix Hindi extension playback and manga source switching",
           "date": "2026-12-13T14:34:39Z",
           "url": "https://github.com/anshdeepofficial1/AniDash/commit/ab7712f51ff2972910f498194251c2706b3a4a65"
-        },
-        {
-          "sha": "b60db78",
-          "message": "fix MAL callback and extension repository validation",
-          "date": "2026-12-13T14:18:04Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/b60db78f9445260f00f79621eaa701159cd2e80e"
         }
       ]
     },
@@ -63,7 +63,7 @@
         "tag": "v2.0.0",
         "name": "v2.0.0",
         "published_at": "2026-12-17T12:42:23Z",
-        "downloads": 56,
+        "downloads": 60,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.0"
       },
       "commits": [
@@ -147,7 +147,7 @@
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 945,
+        "downloads": 986,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
@@ -261,11 +261,11 @@
       "url": "https://github.com/anshdeepofficial1/Pitchcraft",
       "homepage": "",
       "description": null,
-      "language": "Kotlin",
+      "language": "TypeScript",
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "pushed_at": "2026-12-12T16:44:12Z",
+      "pushed_at": "2026-12-22T11:39:39Z",
       "release": {
         "tag": "v1.0.2",
         "name": "Pitchcraft 1.0.2",
@@ -275,28 +275,28 @@
       },
       "commits": [
         {
-          "sha": "047c464",
-          "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-          "date": "2026-12-12T16:44:12Z",
-          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/047c464af85507d65e502e1c1c55fa68ebb1e767"
+          "sha": "a2034b2",
+          "message": "Align OkHttp and URLConnection adapters and fail screen checks when preview exits",
+          "date": "2026-12-22T11:39:37Z",
+          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/a2034b2b9c2eecb23702a1715be14e7388bfe809"
         },
         {
-          "sha": "a196a21",
-          "message": "Link public project to official developer profile",
-          "date": "2026-11-15T13:36:37Z",
-          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/a196a21229db5ba221f70fe5c4b9d058f6260092"
+          "sha": "77373c8",
+          "message": "Add trusted extension runtimes, automatic anime sources, appearance preferences and season-aware artwork with IMDb metadata",
+          "date": "2026-12-22T11:29:25Z",
+          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/77373c8c54f48013f9e9e2cd13bec523aac80a18"
         },
         {
-          "sha": "8b79ee8",
-          "message": "merge: integrate reference-first premium UI rebuild",
-          "date": "2026-10-11T17:36:54Z",
-          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/8b79ee87cce129a11f8149ddf8b2baccdc385808"
+          "sha": "4a7183c",
+          "message": "Resolve Kotlin serialization plugin from Maven Central in device module",
+          "date": "2026-12-22T11:24:59Z",
+          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/4a7183cc81001f7e261c13d4fe78ffbbc612f240"
         },
         {
-          "sha": "9efa7a5",
-          "message": "test: use eight temporary emulator photos to verify actual two-column masonry",
-          "date": "2026-10-11T11:47:28Z",
-          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/9efa7a50c945fbbb6c0223231044253d2854cbaa"
+          "sha": "15a2a70",
+          "message": "Connect pinned AniDash Aniyomi source methods to Android and scope loading to explicitly selected package",
+          "date": "2026-12-22T11:21:52Z",
+          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/15a2a7059162dee262c9d23405fdc5119567e027"
         }
       ]
     },
@@ -459,6 +459,30 @@
   ],
   "recent_activity": [
     {
+      "sha": "a2034b2",
+      "message": "Align OkHttp and URLConnection adapters and fail screen checks when preview exits",
+      "date": "2026-12-22T11:39:37Z",
+      "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/a2034b2b9c2eecb23702a1715be14e7388bfe809",
+      "project": "Pitchcraft",
+      "repo": "Pitchcraft"
+    },
+    {
+      "sha": "77373c8",
+      "message": "Add trusted extension runtimes, automatic anime sources, appearance preferences and season-aware artwork with IMDb metadata",
+      "date": "2026-12-22T11:29:25Z",
+      "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/77373c8c54f48013f9e9e2cd13bec523aac80a18",
+      "project": "Pitchcraft",
+      "repo": "Pitchcraft"
+    },
+    {
+      "sha": "234ae0f",
+      "message": "Fix wrong-season episodes and mid-playback freezes",
+      "date": "2026-12-22T10:29:36Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/234ae0f3b0ae94ebe386e8e27d2ac3bf1a2d30ef",
+      "project": "AniDash",
+      "repo": "AniDash"
+    },
+    {
       "sha": "10a587b",
       "message": "fix home search and downloaded playback",
       "date": "2026-12-21T04:53:49Z",
@@ -481,30 +505,6 @@
       "url": "https://github.com/anshdeepofficial1/VYBE/commit/26a59461d98c8a999dafcac37fe64ac9b157cb1c",
       "project": "VYBE",
       "repo": "VYBE"
-    },
-    {
-      "sha": "703ee97",
-      "message": "Retry the current filler page when Jikan fails (#54)",
-      "date": "2026-12-16T08:18:13Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/703ee97380d0d4758edea4b8f343c0bd6c970388",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
-      "sha": "c6d4557",
-      "message": "Filler episode highlighting and skip prompt; stop mid-play restarts; playback event log (#53)",
-      "date": "2026-12-16T07:51:02Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/c6d4557b20b7f49cfaa8a5e0456b1086bae68afd",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
-      "sha": "5d37976",
-      "message": "fix Hindi sources, extensions, audio downloads, and manga repositories",
-      "date": "2026-12-15T07:51:43Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/5d37976a7dd5160957c9b53466b0df27f7e2d0e1",
-      "project": "AniDash",
-      "repo": "AniDash"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-22T14:00:30+00:00",
-  "active_project": "Pitchcraft",
+  "generated_at": "2026-12-23T13:49:25+00:00",
+  "active_project": "ZYLO",
   "projects": [
     {
       "repo": "AniDash",
@@ -13,12 +13,12 @@
       "stars": 36,
       "forks": 2,
       "issues": 5,
-      "pushed_at": "2026-12-22T10:29:47Z",
+      "pushed_at": "2026-12-23T06:14:22Z",
       "release": {
         "tag": "v4.2.1",
         "name": "AniDash v4.2.1",
         "published_at": "2026-12-21T05:25:28Z",
-        "downloads": 364,
+        "downloads": 511,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.1"
       },
       "commits": [
@@ -57,39 +57,39 @@
       "language": "Kotlin",
       "stars": 3,
       "forks": 0,
-      "issues": 0,
-      "pushed_at": "2026-12-17T13:11:39Z",
+      "issues": 1,
+      "pushed_at": "2026-12-23T05:02:39Z",
       "release": {
-        "tag": "v2.0.0",
-        "name": "v2.0.0",
-        "published_at": "2026-12-17T12:42:23Z",
-        "downloads": 60,
-        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.0"
+        "tag": "v2.0.2",
+        "name": "v2.0.2",
+        "published_at": "2026-12-22T15:49:35Z",
+        "downloads": 20,
+        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.2"
       },
       "commits": [
         {
-          "sha": "e32cdfe",
-          "message": "Configure clean CodeQL Java/Kotlin security scan",
-          "date": "2026-12-17T13:11:39Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/e32cdfed24987806cb4395f57b040b6318d54cdf"
+          "sha": "994d3af",
+          "message": "Adapt Plezy's GPL-3.0 website layout for VYBE\\n\\nUse VYBE branding, screenshots, releases, product information and FAQs; retain existing app links, OAuth callback and installation API. Preserve upstream website attribution.",
+          "date": "2026-12-23T05:01:07Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/994d3af0e6538f2341e31ce81aa235681448c916"
         },
         {
-          "sha": "26a5946",
-          "message": "Make Android CI manual-only and skip flaky network tests",
-          "date": "2026-12-17T13:06:13Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/26a59461d98c8a999dafcac37fe64ac9b157cb1c"
+          "sha": "3351fd1",
+          "message": "Clean up v2.0.2 release notes, manifest, and website copy",
+          "date": "2026-12-22T15:56:45Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/3351fd16bf9904bdb73cf2c78ce57fc2fa181865"
         },
         {
-          "sha": "a7773d1",
-          "message": "Use VYBE sponsor links in docs/FUNDING.yml",
-          "date": "2026-12-17T13:00:18Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/a7773d1ff1ea138ae62df4c6612cae74e7711371"
+          "sha": "56e25ca",
+          "message": "v2.0.2: Echo-style inline lyrics, duration-matched sync, AI Lab (Gemini BYOK), sleep timer pill",
+          "date": "2026-12-22T15:49:14Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/56e25ca9baee308bfbd719bce9ebe5381f9edd42"
         },
         {
-          "sha": "ab2fe42",
-          "message": "Use VYBE sponsor links in .github/FUNDING.yml",
-          "date": "2026-12-17T13:00:14Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/ab2fe421191e3ed0e9df6534f0c670a5b7033ac2"
+          "sha": "70150ae",
+          "message": "VYBE 2.0.1 — Cinematic themes overhaul, safe downloads, Spotify settings & responsive UI",
+          "date": "2026-12-22T15:09:37Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/70150ae1d43d8aa075ec03d0266ccd68accce7de"
         }
       ]
     },
@@ -142,15 +142,27 @@
       "stars": 6,
       "forks": 2,
       "issues": 2,
-      "pushed_at": "2026-12-12T16:44:21Z",
+      "pushed_at": "2026-12-23T12:18:01Z",
       "release": {
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 986,
+        "downloads": 1018,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
+        {
+          "sha": "af645d6",
+          "message": "Focus ZYLO on movies, series and official watch options",
+          "date": "2026-12-23T12:17:48Z",
+          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/af645d6a644c3f13e55ff10699fce380fb34938d"
+        },
+        {
+          "sha": "4bd5d77",
+          "message": "Revamp ZYLO catalog, settings and browser playback",
+          "date": "2026-12-23T12:04:10Z",
+          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/4bd5d77176ef0cf5e76230cf0e988c226054a176"
+        },
         {
           "sha": "228f71e",
           "message": "docs: update portfolio URL to anshdeepofficial1.tech",
@@ -162,18 +174,6 @@
           "message": "docs: refresh ZYLO README for v2.2.9 and web platform",
           "date": "2026-12-02T06:54:18Z",
           "url": "https://github.com/anshdeepofficial1/ZYLO/commit/e0e6a931f4430c410c1aed1b6e1f2bffd1485aa1"
-        },
-        {
-          "sha": "b3b5bd6",
-          "message": "fix(release): harden playback and ship ZYLO v2.2.7",
-          "date": "2026-11-20T11:47:47Z",
-          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/b3b5bd68b2787f81a0e0337360a4b92a32cc8e1e"
-        },
-        {
-          "sha": "9e6b0f0",
-          "message": "Organize ZYLO store screenshots and add README gallery",
-          "date": "2026-11-19T07:56:12Z",
-          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/9e6b0f0387d267917d21712dec769f2eb5c1aa57"
         }
       ]
     },
@@ -265,7 +265,7 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "pushed_at": "2026-12-22T11:39:39Z",
+      "pushed_at": "2026-12-23T10:32:18Z",
       "release": {
         "tag": "v1.0.2",
         "name": "Pitchcraft 1.0.2",
@@ -275,28 +275,28 @@
       },
       "commits": [
         {
-          "sha": "a2034b2",
-          "message": "Align OkHttp and URLConnection adapters and fail screen checks when preview exits",
-          "date": "2026-12-22T11:39:37Z",
-          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/a2034b2b9c2eecb23702a1715be14e7388bfe809"
+          "sha": "eef5e2a",
+          "message": "Simplify Play, guard stale playback requests and keep watched progress and season selection",
+          "date": "2026-12-23T10:32:17Z",
+          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/eef5e2aca6de2f839b6e763a519e8ded29ffb0e1"
         },
         {
-          "sha": "77373c8",
-          "message": "Add trusted extension runtimes, automatic anime sources, appearance preferences and season-aware artwork with IMDb metadata",
-          "date": "2026-12-22T11:29:25Z",
-          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/77373c8c54f48013f9e9e2cd13bec523aac80a18"
+          "sha": "105320a",
+          "message": "Save resolved titles and tracker IDs for favorites opened through Android deep links",
+          "date": "2026-12-22T16:31:54Z",
+          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/105320a3490eb1b4dd34d230d612986cabaca49e"
         },
         {
-          "sha": "4a7183c",
-          "message": "Resolve Kotlin serialization plugin from Maven Central in device module",
-          "date": "2026-12-22T11:24:59Z",
-          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/4a7183cc81001f7e261c13d4fe78ffbbc612f240"
+          "sha": "a2ec400",
+          "message": "Isolate signed test installs, share episode artwork across cards and verify the packaged APK on Android",
+          "date": "2026-12-22T16:18:44Z",
+          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/a2ec400caa6e7eac14309f7817c8ff43bea3f047"
         },
         {
-          "sha": "15a2a70",
-          "message": "Connect pinned AniDash Aniyomi source methods to Android and scope loading to explicitly selected package",
-          "date": "2026-12-22T11:21:52Z",
-          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/15a2a7059162dee262c9d23405fdc5119567e027"
+          "sha": "c3b54f2",
+          "message": "Handle a stalled Pixel Launcher covering onboarding on cold emulator boots",
+          "date": "2026-12-22T15:53:56Z",
+          "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/c3b54f2681121458dda56fb22de36f1e1bacb766"
         }
       ]
     },
@@ -459,50 +459,50 @@
   ],
   "recent_activity": [
     {
-      "sha": "a2034b2",
-      "message": "Align OkHttp and URLConnection adapters and fail screen checks when preview exits",
-      "date": "2026-12-22T11:39:37Z",
-      "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/a2034b2b9c2eecb23702a1715be14e7388bfe809",
+      "sha": "af645d6",
+      "message": "Focus ZYLO on movies, series and official watch options",
+      "date": "2026-12-23T12:17:48Z",
+      "url": "https://github.com/anshdeepofficial1/ZYLO/commit/af645d6a644c3f13e55ff10699fce380fb34938d",
+      "project": "ZYLO",
+      "repo": "ZYLO"
+    },
+    {
+      "sha": "4bd5d77",
+      "message": "Revamp ZYLO catalog, settings and browser playback",
+      "date": "2026-12-23T12:04:10Z",
+      "url": "https://github.com/anshdeepofficial1/ZYLO/commit/4bd5d77176ef0cf5e76230cf0e988c226054a176",
+      "project": "ZYLO",
+      "repo": "ZYLO"
+    },
+    {
+      "sha": "eef5e2a",
+      "message": "Simplify Play, guard stale playback requests and keep watched progress and season selection",
+      "date": "2026-12-23T10:32:17Z",
+      "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/eef5e2aca6de2f839b6e763a519e8ded29ffb0e1",
       "project": "Pitchcraft",
       "repo": "Pitchcraft"
     },
     {
-      "sha": "77373c8",
-      "message": "Add trusted extension runtimes, automatic anime sources, appearance preferences and season-aware artwork with IMDb metadata",
-      "date": "2026-12-22T11:29:25Z",
-      "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/77373c8c54f48013f9e9e2cd13bec523aac80a18",
-      "project": "Pitchcraft",
-      "repo": "Pitchcraft"
-    },
-    {
-      "sha": "234ae0f",
-      "message": "Fix wrong-season episodes and mid-playback freezes",
-      "date": "2026-12-22T10:29:36Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/234ae0f3b0ae94ebe386e8e27d2ac3bf1a2d30ef",
-      "project": "AniDash",
-      "repo": "AniDash"
-    },
-    {
-      "sha": "10a587b",
-      "message": "fix home search and downloaded playback",
-      "date": "2026-12-21T04:53:49Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/10a587bb414513ab87f5b9ef918c8ca50ffa8da8",
-      "project": "AniDash",
-      "repo": "AniDash"
-    },
-    {
-      "sha": "e32cdfe",
-      "message": "Configure clean CodeQL Java/Kotlin security scan",
-      "date": "2026-12-17T13:11:39Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/e32cdfed24987806cb4395f57b040b6318d54cdf",
+      "sha": "994d3af",
+      "message": "Adapt Plezy's GPL-3.0 website layout for VYBE\\n\\nUse VYBE branding, screenshots, releases, product information and FAQs; retain existing app links, OAuth callback and installation API. Preserve upstream website attribution.",
+      "date": "2026-12-23T05:01:07Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/994d3af0e6538f2341e31ce81aa235681448c916",
       "project": "VYBE",
       "repo": "VYBE"
     },
     {
-      "sha": "26a5946",
-      "message": "Make Android CI manual-only and skip flaky network tests",
-      "date": "2026-12-17T13:06:13Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/26a59461d98c8a999dafcac37fe64ac9b157cb1c",
+      "sha": "105320a",
+      "message": "Save resolved titles and tracker IDs for favorites opened through Android deep links",
+      "date": "2026-12-22T16:31:54Z",
+      "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/105320a3490eb1b4dd34d230d612986cabaca49e",
+      "project": "Pitchcraft",
+      "repo": "Pitchcraft"
+    },
+    {
+      "sha": "3351fd1",
+      "message": "Clean up v2.0.2 release notes, manifest, and website copy",
+      "date": "2026-12-22T15:56:45Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/3351fd16bf9904bdb73cf2c78ce57fc2fa181865",
       "project": "VYBE",
       "repo": "VYBE"
     }

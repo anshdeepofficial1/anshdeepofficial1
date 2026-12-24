@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-23T13:49:25+00:00",
-  "active_project": "ZYLO",
+  "generated_at": "2026-12-24T13:53:10+00:00",
+  "active_project": "AniDash-Website",
   "projects": [
     {
       "repo": "AniDash",
@@ -12,13 +12,13 @@
       "language": "Dart",
       "stars": 36,
       "forks": 2,
-      "issues": 5,
-      "pushed_at": "2026-12-23T06:14:22Z",
+      "issues": 1,
+      "pushed_at": "2026-12-24T06:22:06Z",
       "release": {
         "tag": "v4.2.1",
         "name": "AniDash v4.2.1",
         "published_at": "2026-12-21T05:25:28Z",
-        "downloads": 511,
+        "downloads": 646,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.1"
       },
       "commits": [
@@ -63,7 +63,7 @@
         "tag": "v2.0.2",
         "name": "v2.0.2",
         "published_at": "2026-12-22T15:49:35Z",
-        "downloads": 20,
+        "downloads": 28,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.2"
       },
       "commits": [
@@ -147,7 +147,7 @@
         "tag": "v2.3.1",
         "name": "ZYLO 2.3.1",
         "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 1018,
+        "downloads": 1045,
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
       },
       "commits": [
@@ -187,7 +187,7 @@
       "stars": 0,
       "forks": 0,
       "issues": 11,
-      "pushed_at": "2026-12-17T03:54:28Z",
+      "pushed_at": "2026-12-24T03:54:09Z",
       "release": null,
       "commits": [
         {
@@ -310,9 +310,15 @@
       "stars": 0,
       "forks": 0,
       "issues": 11,
-      "pushed_at": "2026-12-16T08:18:13Z",
+      "pushed_at": "2026-12-24T09:35:38Z",
       "release": null,
       "commits": [
+        {
+          "sha": "242d73b",
+          "message": "Hindi: map split-cour parts (Part 2/3) past earlier parts; add Check servers diagnostic (#55)",
+          "date": "2026-12-24T09:35:38Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/242d73bd56b8e159ca55fcb43a22bbc59213c5d7"
+        },
         {
           "sha": "703ee97",
           "message": "Retry the current filler page when Jikan fails (#54)",
@@ -330,12 +336,6 @@
           "message": "Rank servers by reliability, remember last working server, single episode title, mid-episode recovery (#52)",
           "date": "2026-12-15T09:33:36Z",
           "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/a01b547c69fd3fdfe5066f3350e47e660bfa9ecc"
-        },
-        {
-          "sha": "215d6bf",
-          "message": "Media Worker /health reports deployed version (#49)",
-          "date": "2026-12-13T18:04:15Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/215d6bfbb674a3319e1fc2843bfcf6ade71c143d"
         }
       ]
     },
@@ -459,6 +459,14 @@
   ],
   "recent_activity": [
     {
+      "sha": "242d73b",
+      "message": "Hindi: map split-cour parts (Part 2/3) past earlier parts; add Check servers diagnostic (#55)",
+      "date": "2026-12-24T09:35:38Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/242d73bd56b8e159ca55fcb43a22bbc59213c5d7",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
       "sha": "af645d6",
       "message": "Focus ZYLO on movies, series and official watch options",
       "date": "2026-12-23T12:17:48Z",
@@ -497,14 +505,6 @@
       "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/105320a3490eb1b4dd34d230d612986cabaca49e",
       "project": "Pitchcraft",
       "repo": "Pitchcraft"
-    },
-    {
-      "sha": "3351fd1",
-      "message": "Clean up v2.0.2 release notes, manifest, and website copy",
-      "date": "2026-12-22T15:56:45Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/3351fd16bf9904bdb73cf2c78ce57fc2fa181865",
-      "project": "VYBE",
-      "repo": "VYBE"
     }
   ]
 }

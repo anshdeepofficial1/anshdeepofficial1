@@ -15,44 +15,44 @@
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.16s" fill="freeze"/>
           <circle cx="34" cy="69" r="4" fill="#39d353"/>
-          <text x="52" y="72" class="repo" font-size="9">AniDash Web</text>
-          <text x="145" y="72" class="bright" font-size="10">Hindi: map split-cour parts (Part 2/3) past earlier parts; add Check se…</text>
-          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">242d73b · Dec 24</text>
+          <text x="52" y="72" class="repo" font-size="9">VYBE</text>
+          <text x="145" y="72" class="bright" font-size="10">v2.0.4: Live mini-player progress, sharp artwork cache, Hi-Res refresh…</text>
+          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">5e6d53e · Dec 25</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.27s" fill="freeze"/>
           <circle cx="34" cy="103" r="4" fill="#39d353"/>
-          <text x="52" y="106" class="repo" font-size="9">ZYLO</text>
-          <text x="145" y="106" class="bright" font-size="10">Focus ZYLO on movies, series and official watch options</text>
-          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">af645d6 · Dec 23</text>
+          <text x="52" y="106" class="repo" font-size="9">VYBE</text>
+          <text x="145" y="106" class="bright" font-size="10">v2.0.3: Winter Santa &amp; aurora, festival side lights fix, colliding Eart…</text>
+          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">22db83a · Dec 25</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.38s" fill="freeze"/>
           <circle cx="34" cy="137" r="4" fill="#39d353"/>
-          <text x="52" y="140" class="repo" font-size="9">ZYLO</text>
-          <text x="145" y="140" class="bright" font-size="10">Revamp ZYLO catalog, settings and browser playback</text>
-          <text x="808" y="140" text-anchor="end" class="muted" font-size="8">4bd5d77 · Dec 23</text>
+          <text x="52" y="140" class="repo" font-size="9">AniDash Web</text>
+          <text x="145" y="140" class="bright" font-size="10">Hindi: map split-cour parts (Part 2/3) past earlier parts; add Check se…</text>
+          <text x="808" y="140" text-anchor="end" class="muted" font-size="8">242d73b · Dec 24</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.49s" fill="freeze"/>
           <circle cx="34" cy="171" r="4" fill="#39d353"/>
-          <text x="52" y="174" class="repo" font-size="9">Pitchcraft</text>
-          <text x="145" y="174" class="bright" font-size="10">Simplify Play, guard stale playback requests and keep watched progress…</text>
-          <text x="808" y="174" text-anchor="end" class="muted" font-size="8">eef5e2a · Dec 23</text>
+          <text x="52" y="174" class="repo" font-size="9">ZYLO</text>
+          <text x="145" y="174" class="bright" font-size="10">Focus ZYLO on movies, series and official watch options</text>
+          <text x="808" y="174" text-anchor="end" class="muted" font-size="8">af645d6 · Dec 23</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.60s" fill="freeze"/>
           <circle cx="34" cy="205" r="4" fill="#39d353"/>
-          <text x="52" y="208" class="repo" font-size="9">VYBE</text>
-          <text x="145" y="208" class="bright" font-size="10">Adapt Plezy&#x27;s GPL-3.0 website layout for VYBE\n\nUse VYBE branding, scr…</text>
-          <text x="808" y="208" text-anchor="end" class="muted" font-size="8">994d3af · Dec 23</text>
+          <text x="52" y="208" class="repo" font-size="9">ZYLO</text>
+          <text x="145" y="208" class="bright" font-size="10">Revamp ZYLO catalog, settings and browser playback</text>
+          <text x="808" y="208" text-anchor="end" class="muted" font-size="8">4bd5d77 · Dec 23</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.71s" fill="freeze"/>
           <circle cx="34" cy="239" r="4" fill="#39d353"/>
           <text x="52" y="242" class="repo" font-size="9">Pitchcraft</text>
-          <text x="145" y="242" class="bright" font-size="10">Save resolved titles and tracker IDs for favorites opened through Andro…</text>
-          <text x="808" y="242" text-anchor="end" class="muted" font-size="8">105320a · Dec 22</text>
+          <text x="145" y="242" class="bright" font-size="10">Simplify Play, guard stale playback requests and keep watched progress…</text>
+          <text x="808" y="242" text-anchor="end" class="muted" font-size="8">eef5e2a · Dec 23</text>
         </g>
 <text x="24" y="272" class="muted" font-size="9">showing a mixed timeline across the featured repositories</text>
 <rect x="808" y="260" width="8" height="14" rx="1" fill="#39d353"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>

@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-25T13:47:14+00:00",
-  "active_project": "VYBE",
+  "generated_at": "2026-12-26T13:03:14+00:00",
+  "active_project": "ZYLO",
   "projects": [
     {
       "repo": "AniDash",
@@ -10,15 +10,15 @@
       "homepage": "https://anidashweb.vercel.app",
       "description": "AniDash – Open-source anime streaming, tracking, manga and offline download app for Android.",
       "language": "Dart",
-      "stars": 36,
+      "stars": 37,
       "forks": 2,
-      "issues": 1,
-      "pushed_at": "2026-12-25T06:24:19Z",
+      "issues": 2,
+      "pushed_at": "2026-12-26T06:11:22Z",
       "release": {
         "tag": "v4.2.1",
         "name": "AniDash v4.2.1",
         "published_at": "2026-12-21T05:25:28Z",
-        "downloads": 752,
+        "downloads": 877,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.1"
       },
       "commits": [
@@ -63,7 +63,7 @@
         "tag": "v2.0.4",
         "name": "v2.0.4",
         "published_at": "2026-12-25T13:28:45Z",
-        "downloads": 2,
+        "downloads": 20,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.4"
       },
       "commits": [
@@ -142,15 +142,27 @@
       "stars": 6,
       "forks": 2,
       "issues": 2,
-      "pushed_at": "2026-12-23T12:18:01Z",
+      "pushed_at": "2026-12-26T10:02:09Z",
       "release": {
-        "tag": "v2.3.1",
-        "name": "ZYLO 2.3.1",
-        "published_at": "2026-12-08T07:55:16Z",
-        "downloads": 1077,
-        "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.3.1"
+        "tag": "v2.4.1",
+        "name": "ZYLO 2.4.1",
+        "published_at": "2026-12-26T10:02:45Z",
+        "downloads": 0,
+        "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.4.1"
       },
       "commits": [
+        {
+          "sha": "89c98ff",
+          "message": "Release ZYLO 2.4.1: navigation and authorized addons",
+          "date": "2026-12-26T10:01:42Z",
+          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/89c98ffbaefe5892732da96db169088d7be4be03"
+        },
+        {
+          "sha": "f493e9c",
+          "message": "Release ZYLO 2.4.0: HDPlay4u direct HLS, 4x speed cap, buffer and download UX",
+          "date": "2026-12-26T08:03:35Z",
+          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/f493e9cb1f072039b58bd16ee85a5a05d956abe0"
+        },
         {
           "sha": "af645d6",
           "message": "Focus ZYLO on movies, series and official watch options",
@@ -162,18 +174,6 @@
           "message": "Revamp ZYLO catalog, settings and browser playback",
           "date": "2026-12-23T12:04:10Z",
           "url": "https://github.com/anshdeepofficial1/ZYLO/commit/4bd5d77176ef0cf5e76230cf0e988c226054a176"
-        },
-        {
-          "sha": "228f71e",
-          "message": "docs: update portfolio URL to anshdeepofficial1.tech",
-          "date": "2026-12-12T16:44:21Z",
-          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/228f71e3a93602a3196c76296a3084bf125f4bd3"
-        },
-        {
-          "sha": "e0e6a93",
-          "message": "docs: refresh ZYLO README for v2.2.9 and web platform",
-          "date": "2026-12-02T06:54:18Z",
-          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/e0e6a931f4430c410c1aed1b6e1f2bffd1485aa1"
         }
       ]
     },
@@ -459,6 +459,22 @@
   ],
   "recent_activity": [
     {
+      "sha": "89c98ff",
+      "message": "Release ZYLO 2.4.1: navigation and authorized addons",
+      "date": "2026-12-26T10:01:42Z",
+      "url": "https://github.com/anshdeepofficial1/ZYLO/commit/89c98ffbaefe5892732da96db169088d7be4be03",
+      "project": "ZYLO",
+      "repo": "ZYLO"
+    },
+    {
+      "sha": "f493e9c",
+      "message": "Release ZYLO 2.4.0: HDPlay4u direct HLS, 4x speed cap, buffer and download UX",
+      "date": "2026-12-26T08:03:35Z",
+      "url": "https://github.com/anshdeepofficial1/ZYLO/commit/f493e9cb1f072039b58bd16ee85a5a05d956abe0",
+      "project": "ZYLO",
+      "repo": "ZYLO"
+    },
+    {
       "sha": "5e6d53e",
       "message": "v2.0.4: Live mini-player progress, sharp artwork cache, Hi-Res refresh fix, 30s Santa & Winter variety",
       "date": "2026-12-25T13:28:41Z",
@@ -481,22 +497,6 @@
       "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/242d73bd56b8e159ca55fcb43a22bbc59213c5d7",
       "project": "AniDash Web",
       "repo": "AniDash-Website"
-    },
-    {
-      "sha": "af645d6",
-      "message": "Focus ZYLO on movies, series and official watch options",
-      "date": "2026-12-23T12:17:48Z",
-      "url": "https://github.com/anshdeepofficial1/ZYLO/commit/af645d6a644c3f13e55ff10699fce380fb34938d",
-      "project": "ZYLO",
-      "repo": "ZYLO"
-    },
-    {
-      "sha": "4bd5d77",
-      "message": "Revamp ZYLO catalog, settings and browser playback",
-      "date": "2026-12-23T12:04:10Z",
-      "url": "https://github.com/anshdeepofficial1/ZYLO/commit/4bd5d77176ef0cf5e76230cf0e988c226054a176",
-      "project": "ZYLO",
-      "repo": "ZYLO"
     },
     {
       "sha": "eef5e2a",

@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-27T13:17:09+00:00",
+  "generated_at": "2026-12-28T16:39:44+00:00",
   "active_project": "AniDash",
   "projects": [
     {
@@ -13,12 +13,12 @@
       "stars": 37,
       "forks": 2,
       "issues": 2,
-      "pushed_at": "2026-12-27T05:58:27Z",
+      "pushed_at": "2026-12-28T06:55:18Z",
       "release": {
         "tag": "v4.2.1",
         "name": "AniDash v4.2.1",
         "published_at": "2026-12-21T05:25:28Z",
-        "downloads": 995,
+        "downloads": 1113,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.1"
       },
       "commits": [
@@ -55,7 +55,7 @@
       "homepage": "https://vybetune.vercel.app/",
       "description": "VYBE — a modern Android music player",
       "language": "Kotlin",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "issues": 1,
       "pushed_at": "2026-12-26T15:25:46Z",
@@ -63,7 +63,7 @@
         "tag": "v2.0.4",
         "name": "v2.0.4",
         "published_at": "2026-12-25T13:28:45Z",
-        "downloads": 88,
+        "downloads": 128,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.4"
       },
       "commits": [

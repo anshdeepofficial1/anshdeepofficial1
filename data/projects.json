@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-28T16:39:44+00:00",
-  "active_project": "AniDash",
+  "generated_at": "2026-12-29T15:00:53+00:00",
+  "active_project": "VYBE",
   "projects": [
     {
       "repo": "AniDash",
@@ -13,12 +13,12 @@
       "stars": 37,
       "forks": 2,
       "issues": 2,
-      "pushed_at": "2026-12-28T06:55:18Z",
+      "pushed_at": "2026-12-29T07:22:42Z",
       "release": {
         "tag": "v4.2.1",
         "name": "AniDash v4.2.1",
         "published_at": "2026-12-21T05:25:28Z",
-        "downloads": 1113,
+        "downloads": 1199,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.1"
       },
       "commits": [
@@ -58,15 +58,21 @@
       "stars": 4,
       "forks": 0,
       "issues": 1,
-      "pushed_at": "2026-12-26T15:25:46Z",
+      "pushed_at": "2026-12-29T11:05:47Z",
       "release": {
-        "tag": "v2.0.4",
-        "name": "v2.0.4",
-        "published_at": "2026-12-25T13:28:45Z",
-        "downloads": 128,
-        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.4"
+        "tag": "v2.0.5",
+        "name": "v2.0.5",
+        "published_at": "2026-12-29T11:05:48Z",
+        "downloads": 10,
+        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.5"
       },
       "commits": [
+        {
+          "sha": "1c65cfd",
+          "message": "v2.0.5: AI Home Feed curator, background release worker, no ready spam, tight lyrics sync, related mix & mode persistence",
+          "date": "2026-12-29T11:05:22Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/1c65cfd4f6de1ed9193228d36eafb2eb34ed883a"
+        },
         {
           "sha": "cf70ca1",
           "message": "Delete docs/CONTRIBUTING.md",
@@ -84,12 +90,6 @@
           "message": "v2.0.3: Winter Santa & aurora, festival side lights fix, colliding Earths, Radar history, Feature Guide",
           "date": "2026-12-25T06:02:27Z",
           "url": "https://github.com/anshdeepofficial1/VYBE/commit/22db83a412898e6ec9dde213a6fa808d8b6fded4"
-        },
-        {
-          "sha": "994d3af",
-          "message": "Adapt Plezy's GPL-3.0 website layout for VYBE\\n\\nUse VYBE branding, screenshots, releases, product information and FAQs; retain existing app links, OAuth callback and installation API. Preserve upstream website attribution.",
-          "date": "2026-12-23T05:01:07Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/994d3af0e6538f2341e31ce81aa235681448c916"
         }
       ]
     },
@@ -141,7 +141,7 @@
       "language": "JavaScript",
       "stars": 6,
       "forks": 2,
-      "issues": 2,
+      "issues": 1,
       "pushed_at": "2026-12-26T10:02:09Z",
       "release": {
         "tag": "v2.4.1",
@@ -459,6 +459,14 @@
   ],
   "recent_activity": [
     {
+      "sha": "1c65cfd",
+      "message": "v2.0.5: AI Home Feed curator, background release worker, no ready spam, tight lyrics sync, related mix & mode persistence",
+      "date": "2026-12-29T11:05:22Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/1c65cfd4f6de1ed9193228d36eafb2eb34ed883a",
+      "project": "VYBE",
+      "repo": "VYBE"
+    },
+    {
       "sha": "cf70ca1",
       "message": "Delete docs/CONTRIBUTING.md",
       "date": "2026-12-26T15:25:46Z",
@@ -481,14 +489,6 @@
       "url": "https://github.com/anshdeepofficial1/ZYLO/commit/f493e9cb1f072039b58bd16ee85a5a05d956abe0",
       "project": "ZYLO",
       "repo": "ZYLO"
-    },
-    {
-      "sha": "5e6d53e",
-      "message": "v2.0.4: Live mini-player progress, sharp artwork cache, Hi-Res refresh fix, 30s Santa & Winter variety",
-      "date": "2026-12-25T13:28:41Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/5e6d53eea970004d5abd28cff77a32616179e03e",
-      "project": "VYBE",
-      "repo": "VYBE"
     },
     {
       "sha": "242d73b",

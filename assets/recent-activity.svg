@@ -16,29 +16,29 @@
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.16s" fill="freeze"/>
           <circle cx="34" cy="69" r="4" fill="#39d353"/>
           <text x="52" y="72" class="repo" font-size="9">VYBE</text>
-          <text x="145" y="72" class="bright" font-size="10">Delete docs/CONTRIBUTING.md</text>
-          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">cf70ca1 · Dec 26</text>
+          <text x="145" y="72" class="bright" font-size="10">v2.0.5: AI Home Feed curator, background release worker, no ready spam,…</text>
+          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">1c65cfd · Dec 29</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.27s" fill="freeze"/>
           <circle cx="34" cy="103" r="4" fill="#39d353"/>
-          <text x="52" y="106" class="repo" font-size="9">ZYLO</text>
-          <text x="145" y="106" class="bright" font-size="10">Release ZYLO 2.4.1: navigation and authorized addons</text>
-          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">89c98ff · Dec 26</text>
+          <text x="52" y="106" class="repo" font-size="9">VYBE</text>
+          <text x="145" y="106" class="bright" font-size="10">Delete docs/CONTRIBUTING.md</text>
+          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">cf70ca1 · Dec 26</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.38s" fill="freeze"/>
           <circle cx="34" cy="137" r="4" fill="#39d353"/>
           <text x="52" y="140" class="repo" font-size="9">ZYLO</text>
-          <text x="145" y="140" class="bright" font-size="10">Release ZYLO 2.4.0: HDPlay4u direct HLS, 4x speed cap, buffer and downl…</text>
-          <text x="808" y="140" text-anchor="end" class="muted" font-size="8">f493e9c · Dec 26</text>
+          <text x="145" y="140" class="bright" font-size="10">Release ZYLO 2.4.1: navigation and authorized addons</text>
+          <text x="808" y="140" text-anchor="end" class="muted" font-size="8">89c98ff · Dec 26</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.49s" fill="freeze"/>
           <circle cx="34" cy="171" r="4" fill="#39d353"/>
-          <text x="52" y="174" class="repo" font-size="9">VYBE</text>
-          <text x="145" y="174" class="bright" font-size="10">v2.0.4: Live mini-player progress, sharp artwork cache, Hi-Res refresh…</text>
-          <text x="808" y="174" text-anchor="end" class="muted" font-size="8">5e6d53e · Dec 25</text>
+          <text x="52" y="174" class="repo" font-size="9">ZYLO</text>
+          <text x="145" y="174" class="bright" font-size="10">Release ZYLO 2.4.0: HDPlay4u direct HLS, 4x speed cap, buffer and downl…</text>
+          <text x="808" y="174" text-anchor="end" class="muted" font-size="8">f493e9c · Dec 26</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.60s" fill="freeze"/>

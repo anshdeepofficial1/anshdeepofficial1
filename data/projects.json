@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-29T15:00:53+00:00",
+  "generated_at": "2026-12-30T14:19:50+00:00",
   "active_project": "VYBE",
   "projects": [
     {
@@ -12,39 +12,39 @@
       "language": "Dart",
       "stars": 37,
       "forks": 2,
-      "issues": 2,
-      "pushed_at": "2026-12-29T07:22:42Z",
+      "issues": 0,
+      "pushed_at": "2026-12-30T13:50:04Z",
       "release": {
-        "tag": "v4.2.1",
-        "name": "AniDash v4.2.1",
-        "published_at": "2026-12-21T05:25:28Z",
-        "downloads": 1199,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v4.2.1"
+        "tag": "v6.0.0",
+        "name": "AniDash v6.0.0",
+        "published_at": "2026-12-30T12:52:17Z",
+        "downloads": 41,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v6.0.0"
       },
       "commits": [
         {
-          "sha": "234ae0f",
-          "message": "Fix wrong-season episodes and mid-playback freezes",
-          "date": "2026-12-22T10:29:36Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/234ae0f3b0ae94ebe386e8e27d2ac3bf1a2d30ef"
+          "sha": "1316fac",
+          "message": "Refresh the AniDash README and introduce the AniDash Go desktop tour (#117)",
+          "date": "2026-12-30T13:50:04Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/1316fac95adf2204b456749045485dfa733e5b55"
         },
         {
-          "sha": "10a587b",
-          "message": "fix home search and downloaded playback",
-          "date": "2026-12-21T04:53:49Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/10a587bb414513ab87f5b9ef918c8ca50ffa8da8"
+          "sha": "c169d25",
+          "message": "fix(security): clear all 13 CodeQL and 21 Dependabot alerts and migrate website to SvelteKit 3",
+          "date": "2026-12-30T13:05:44Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/c169d25e37015717d5013f1959935d08eb6c2b1b"
         },
         {
-          "sha": "5d37976",
-          "message": "fix Hindi sources, extensions, audio downloads, and manga repositories",
-          "date": "2026-12-15T07:51:43Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/5d37976a7dd5160957c9b53466b0df27f7e2d0e1"
+          "sha": "6ab68e9",
+          "message": "Refresh AniDash screenshots and make README gallery collapsible",
+          "date": "2026-12-30T12:59:17Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/6ab68e9a67f8b2ab701110bb23456b75ebffb90f"
         },
         {
-          "sha": "ab7712f",
-          "message": "fix Hindi extension playback and manga source switching",
-          "date": "2026-12-13T14:34:39Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/ab7712f51ff2972910f498194251c2706b3a4a65"
+          "sha": "b4339bc",
+          "message": "docs: update README and replace mobile screenshots with v5.6.3",
+          "date": "2026-12-30T12:16:25Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/b4339bca7264de0d7826c636538ab28f51f2fd1d"
         }
       ]
     },
@@ -57,39 +57,39 @@
       "language": "Kotlin",
       "stars": 4,
       "forks": 0,
-      "issues": 1,
-      "pushed_at": "2026-12-29T11:05:47Z",
+      "issues": 0,
+      "pushed_at": "2026-12-30T13:57:17Z",
       "release": {
-        "tag": "v2.0.5",
-        "name": "v2.0.5",
-        "published_at": "2026-12-29T11:05:48Z",
-        "downloads": 10,
-        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.5"
+        "tag": "v2.0.6",
+        "name": "v2.0.6",
+        "published_at": "2026-12-30T05:09:30Z",
+        "downloads": 29,
+        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.6"
       },
       "commits": [
         {
-          "sha": "1c65cfd",
-          "message": "v2.0.5: AI Home Feed curator, background release worker, no ready spam, tight lyrics sync, related mix & mode persistence",
-          "date": "2026-12-29T11:05:22Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/1c65cfd4f6de1ed9193228d36eafb2eb34ed883a"
+          "sha": "f5e37e8",
+          "message": "docs: refresh v2.0.6 README showcase & overwrite legacy screenshot URLs",
+          "date": "2026-12-30T13:57:10Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/f5e37e89dc1099d70084c4176322d9702faaa376"
         },
         {
-          "sha": "cf70ca1",
-          "message": "Delete docs/CONTRIBUTING.md",
-          "date": "2026-12-26T15:25:46Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/cf70ca1b46a945a0c59794d3c5c12e57307330c5"
+          "sha": "c6f28bf",
+          "message": "Merge pull request #43 from anshdeepofficial1/dependabot/npm_and_yarn/Website/sveltejs/kit-3.7.0",
+          "date": "2026-12-30T13:28:49Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/c6f28bf1950b6b45945c6995f0c166815fd4fb3d"
         },
         {
-          "sha": "5e6d53e",
-          "message": "v2.0.4: Live mini-player progress, sharp artwork cache, Hi-Res refresh fix, 30s Santa & Winter variety",
-          "date": "2026-12-25T13:28:41Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/5e6d53eea970004d5abd28cff77a32616179e03e"
+          "sha": "5ec2afb",
+          "message": "fix(website): complete SvelteKit 3 & Vite 8 migration for PR #43",
+          "date": "2026-12-30T13:26:59Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/5ec2afbc4697a472819349a05dfe5e90c516d29f"
         },
         {
-          "sha": "22db83a",
-          "message": "v2.0.3: Winter Santa & aurora, festival side lights fix, colliding Earths, Radar history, Feature Guide",
-          "date": "2026-12-25T06:02:27Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/22db83a412898e6ec9dde213a6fa808d8b6fded4"
+          "sha": "5ba8421",
+          "message": "security(jiosaavn): replace DES decryption with song.generateAuthToken",
+          "date": "2026-12-30T13:26:52Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/5ba8421713a22f5157cadb89b20743ffb0146984"
         }
       ]
     },
@@ -459,20 +459,36 @@
   ],
   "recent_activity": [
     {
-      "sha": "1c65cfd",
-      "message": "v2.0.5: AI Home Feed curator, background release worker, no ready spam, tight lyrics sync, related mix & mode persistence",
-      "date": "2026-12-29T11:05:22Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/1c65cfd4f6de1ed9193228d36eafb2eb34ed883a",
+      "sha": "f5e37e8",
+      "message": "docs: refresh v2.0.6 README showcase & overwrite legacy screenshot URLs",
+      "date": "2026-12-30T13:57:10Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/f5e37e89dc1099d70084c4176322d9702faaa376",
       "project": "VYBE",
       "repo": "VYBE"
     },
     {
-      "sha": "cf70ca1",
-      "message": "Delete docs/CONTRIBUTING.md",
-      "date": "2026-12-26T15:25:46Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/cf70ca1b46a945a0c59794d3c5c12e57307330c5",
+      "sha": "1316fac",
+      "message": "Refresh the AniDash README and introduce the AniDash Go desktop tour (#117)",
+      "date": "2026-12-30T13:50:04Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/1316fac95adf2204b456749045485dfa733e5b55",
+      "project": "AniDash",
+      "repo": "AniDash"
+    },
+    {
+      "sha": "c6f28bf",
+      "message": "Merge pull request #43 from anshdeepofficial1/dependabot/npm_and_yarn/Website/sveltejs/kit-3.7.0",
+      "date": "2026-12-30T13:28:49Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/c6f28bf1950b6b45945c6995f0c166815fd4fb3d",
       "project": "VYBE",
       "repo": "VYBE"
+    },
+    {
+      "sha": "c169d25",
+      "message": "fix(security): clear all 13 CodeQL and 21 Dependabot alerts and migrate website to SvelteKit 3",
+      "date": "2026-12-30T13:05:44Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/c169d25e37015717d5013f1959935d08eb6c2b1b",
+      "project": "AniDash",
+      "repo": "AniDash"
     },
     {
       "sha": "89c98ff",
@@ -489,22 +505,6 @@
       "url": "https://github.com/anshdeepofficial1/ZYLO/commit/f493e9cb1f072039b58bd16ee85a5a05d956abe0",
       "project": "ZYLO",
       "repo": "ZYLO"
-    },
-    {
-      "sha": "242d73b",
-      "message": "Hindi: map split-cour parts (Part 2/3) past earlier parts; add Check servers diagnostic (#55)",
-      "date": "2026-12-24T09:35:38Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/242d73bd56b8e159ca55fcb43a22bbc59213c5d7",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
-      "sha": "eef5e2a",
-      "message": "Simplify Play, guard stale playback requests and keep watched progress and season selection",
-      "date": "2026-12-23T10:32:17Z",
-      "url": "https://github.com/anshdeepofficial1/Pitchcraft/commit/eef5e2aca6de2f839b6e763a519e8ded29ffb0e1",
-      "project": "Pitchcraft",
-      "repo": "Pitchcraft"
     }
   ]
 }

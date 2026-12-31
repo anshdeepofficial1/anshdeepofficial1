@@ -15,44 +15,44 @@
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.16s" fill="freeze"/>
           <circle cx="34" cy="69" r="4" fill="#39d353"/>
-          <text x="52" y="72" class="repo" font-size="9">VYBE</text>
-          <text x="145" y="72" class="bright" font-size="10">docs: refresh v2.0.6 README showcase &amp; overwrite legacy screenshot URLs</text>
-          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">f5e37e8 · Dec 30</text>
+          <text x="52" y="72" class="repo" font-size="9">AniDash Web</text>
+          <text x="145" y="72" class="bright" font-size="10">Add HTTP addon functionality to the page</text>
+          <text x="808" y="72" text-anchor="end" class="muted" font-size="8">717301e · Dec 31</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.27s" fill="freeze"/>
           <circle cx="34" cy="103" r="4" fill="#39d353"/>
-          <text x="52" y="106" class="repo" font-size="9">AniDash</text>
-          <text x="145" y="106" class="bright" font-size="10">Refresh the AniDash README and introduce the AniDash Go desktop tour (#…</text>
-          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">1316fac · Dec 30</text>
+          <text x="52" y="106" class="repo" font-size="9">AniDash Web</text>
+          <text x="145" y="106" class="bright" font-size="10">Integrate HTTP addon support into episode browser</text>
+          <text x="808" y="106" text-anchor="end" class="muted" font-size="8">9501184 · Dec 31</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.38s" fill="freeze"/>
           <circle cx="34" cy="137" r="4" fill="#39d353"/>
-          <text x="52" y="140" class="repo" font-size="9">VYBE</text>
-          <text x="145" y="140" class="bright" font-size="10">Merge pull request #43 from anshdeepofficial1/dependabot/npm_and_yarn/W…</text>
-          <text x="808" y="140" text-anchor="end" class="muted" font-size="8">c6f28bf · Dec 30</text>
+          <text x="52" y="140" class="repo" font-size="9">AniDash</text>
+          <text x="145" y="140" class="bright" font-size="10">fix(mcp): hydrate new watchlist covers and report cloud-only sync accur…</text>
+          <text x="808" y="140" text-anchor="end" class="muted" font-size="8">1d0398c · Dec 31</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.49s" fill="freeze"/>
           <circle cx="34" cy="171" r="4" fill="#39d353"/>
-          <text x="52" y="174" class="repo" font-size="9">AniDash</text>
-          <text x="145" y="174" class="bright" font-size="10">fix(security): clear all 13 CodeQL and 21 Dependabot alerts and migrate…</text>
-          <text x="808" y="174" text-anchor="end" class="muted" font-size="8">c169d25 · Dec 30</text>
+          <text x="52" y="174" class="repo" font-size="9">VYBE</text>
+          <text x="145" y="174" class="bright" font-size="10">docs: refresh v2.0.6 README showcase &amp; overwrite legacy screenshot URLs</text>
+          <text x="808" y="174" text-anchor="end" class="muted" font-size="8">f5e37e8 · Dec 30</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.60s" fill="freeze"/>
           <circle cx="34" cy="205" r="4" fill="#39d353"/>
-          <text x="52" y="208" class="repo" font-size="9">ZYLO</text>
-          <text x="145" y="208" class="bright" font-size="10">Release ZYLO 2.4.1: navigation and authorized addons</text>
-          <text x="808" y="208" text-anchor="end" class="muted" font-size="8">89c98ff · Dec 26</text>
+          <text x="52" y="208" class="repo" font-size="9">AniDash</text>
+          <text x="145" y="208" class="bright" font-size="10">Refresh the AniDash README and introduce the AniDash Go desktop tour (#…</text>
+          <text x="808" y="208" text-anchor="end" class="muted" font-size="8">1316fac · Dec 30</text>
         </g>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.71s" fill="freeze"/>
           <circle cx="34" cy="239" r="4" fill="#39d353"/>
-          <text x="52" y="242" class="repo" font-size="9">ZYLO</text>
-          <text x="145" y="242" class="bright" font-size="10">Release ZYLO 2.4.0: HDPlay4u direct HLS, 4x speed cap, buffer and downl…</text>
-          <text x="808" y="242" text-anchor="end" class="muted" font-size="8">f493e9c · Dec 26</text>
+          <text x="52" y="242" class="repo" font-size="9">VYBE</text>
+          <text x="145" y="242" class="bright" font-size="10">Merge pull request #43 from anshdeepofficial1/dependabot/npm_and_yarn/W…</text>
+          <text x="808" y="242" text-anchor="end" class="muted" font-size="8">c6f28bf · Dec 30</text>
         </g>
 <text x="24" y="272" class="muted" font-size="9">showing a mixed timeline across the featured repositories</text>
 <rect x="808" y="260" width="8" height="14" rx="1" fill="#39d353"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>

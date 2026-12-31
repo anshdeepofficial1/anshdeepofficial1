@@ -1,7 +1,7 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-30T14:19:50+00:00",
-  "active_project": "VYBE",
+  "generated_at": "2026-12-31T14:32:11+00:00",
+  "active_project": "AniDash-Website",
   "projects": [
     {
       "repo": "AniDash",
@@ -12,16 +12,22 @@
       "language": "Dart",
       "stars": 37,
       "forks": 2,
-      "issues": 0,
-      "pushed_at": "2026-12-30T13:50:04Z",
+      "issues": 1,
+      "pushed_at": "2026-12-31T07:10:09Z",
       "release": {
         "tag": "v6.0.0",
         "name": "AniDash v6.0.0",
         "published_at": "2026-12-30T12:52:17Z",
-        "downloads": 41,
+        "downloads": 332,
         "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v6.0.0"
       },
       "commits": [
+        {
+          "sha": "1d0398c",
+          "message": "fix(mcp): hydrate new watchlist covers and report cloud-only sync accurately",
+          "date": "2026-12-31T07:09:56Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash/commit/1d0398c922f96595534668a5ed80fbb775bcbb3b"
+        },
         {
           "sha": "1316fac",
           "message": "Refresh the AniDash README and introduce the AniDash Go desktop tour (#117)",
@@ -39,12 +45,6 @@
           "message": "Refresh AniDash screenshots and make README gallery collapsible",
           "date": "2026-12-30T12:59:17Z",
           "url": "https://github.com/anshdeepofficial1/AniDash/commit/6ab68e9a67f8b2ab701110bb23456b75ebffb90f"
-        },
-        {
-          "sha": "b4339bc",
-          "message": "docs: update README and replace mobile screenshots with v5.6.3",
-          "date": "2026-12-30T12:16:25Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash/commit/b4339bca7264de0d7826c636538ab28f51f2fd1d"
         }
       ]
     },
@@ -63,7 +63,7 @@
         "tag": "v2.0.6",
         "name": "v2.0.6",
         "published_at": "2026-12-30T05:09:30Z",
-        "downloads": 29,
+        "downloads": 82,
         "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.6"
       },
       "commits": [
@@ -187,7 +187,7 @@
       "stars": 0,
       "forks": 0,
       "issues": 11,
-      "pushed_at": "2026-12-24T03:54:09Z",
+      "pushed_at": "2026-12-31T03:53:58Z",
       "release": null,
       "commits": [
         {
@@ -310,32 +310,32 @@
       "stars": 0,
       "forks": 0,
       "issues": 11,
-      "pushed_at": "2026-12-24T09:35:38Z",
+      "pushed_at": "2026-12-31T10:58:17Z",
       "release": null,
       "commits": [
         {
-          "sha": "242d73b",
-          "message": "Hindi: map split-cour parts (Part 2/3) past earlier parts; add Check servers diagnostic (#55)",
-          "date": "2026-12-24T09:35:38Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/242d73bd56b8e159ca55fcb43a22bbc59213c5d7"
+          "sha": "717301e",
+          "message": "Add HTTP addon functionality to the page",
+          "date": "2026-12-31T10:58:17Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/717301e3bc77d3c899e86cd4b759cfd4f805445d"
         },
         {
-          "sha": "703ee97",
-          "message": "Retry the current filler page when Jikan fails (#54)",
-          "date": "2026-12-16T08:18:13Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/703ee97380d0d4758edea4b8f343c0bd6c970388"
+          "sha": "9501184",
+          "message": "Integrate HTTP addon support into episode browser",
+          "date": "2026-12-31T10:56:18Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/950118449afc0dd100163727e33b7be85a967536"
         },
         {
-          "sha": "c6d4557",
-          "message": "Filler episode highlighting and skip prompt; stop mid-play restarts; playback event log (#53)",
-          "date": "2026-12-16T07:51:02Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/c6d4557b20b7f49cfaa8a5e0456b1086bae68afd"
+          "sha": "5ab1c51",
+          "message": "Add rewrites for Anidash Open API endpoints",
+          "date": "2026-12-31T10:56:10Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/5ab1c51878fff8760539c6d263e6a12ea69979e9"
         },
         {
-          "sha": "a01b547",
-          "message": "Rank servers by reliability, remember last working server, single episode title, mid-episode recovery (#52)",
-          "date": "2026-12-15T09:33:36Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/a01b547c69fd3fdfe5066f3350e47e660bfa9ecc"
+          "sha": "ae9c2e7",
+          "message": "Enhance episode mapping API with CORS support",
+          "date": "2026-12-31T10:56:03Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/ae9c2e7d42303bfe698e29b456a73059a678434e"
         }
       ]
     },
@@ -459,6 +459,30 @@
   ],
   "recent_activity": [
     {
+      "sha": "717301e",
+      "message": "Add HTTP addon functionality to the page",
+      "date": "2026-12-31T10:58:17Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/717301e3bc77d3c899e86cd4b759cfd4f805445d",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
+      "sha": "9501184",
+      "message": "Integrate HTTP addon support into episode browser",
+      "date": "2026-12-31T10:56:18Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/950118449afc0dd100163727e33b7be85a967536",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
+      "sha": "1d0398c",
+      "message": "fix(mcp): hydrate new watchlist covers and report cloud-only sync accurately",
+      "date": "2026-12-31T07:09:56Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash/commit/1d0398c922f96595534668a5ed80fbb775bcbb3b",
+      "project": "AniDash",
+      "repo": "AniDash"
+    },
+    {
       "sha": "f5e37e8",
       "message": "docs: refresh v2.0.6 README showcase & overwrite legacy screenshot URLs",
       "date": "2026-12-30T13:57:10Z",
@@ -481,30 +505,6 @@
       "url": "https://github.com/anshdeepofficial1/VYBE/commit/c6f28bf1950b6b45945c6995f0c166815fd4fb3d",
       "project": "VYBE",
       "repo": "VYBE"
-    },
-    {
-      "sha": "c169d25",
-      "message": "fix(security): clear all 13 CodeQL and 21 Dependabot alerts and migrate website to SvelteKit 3",
-      "date": "2026-12-30T13:05:44Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/c169d25e37015717d5013f1959935d08eb6c2b1b",
-      "project": "AniDash",
-      "repo": "AniDash"
-    },
-    {
-      "sha": "89c98ff",
-      "message": "Release ZYLO 2.4.1: navigation and authorized addons",
-      "date": "2026-12-26T10:01:42Z",
-      "url": "https://github.com/anshdeepofficial1/ZYLO/commit/89c98ffbaefe5892732da96db169088d7be4be03",
-      "project": "ZYLO",
-      "repo": "ZYLO"
-    },
-    {
-      "sha": "f493e9c",
-      "message": "Release ZYLO 2.4.0: HDPlay4u direct HLS, 4x speed cap, buffer and download UX",
-      "date": "2026-12-26T08:03:35Z",
-      "url": "https://github.com/anshdeepofficial1/ZYLO/commit/f493e9cb1f072039b58bd16ee85a5a05d956abe0",
-      "project": "ZYLO",
-      "repo": "ZYLO"
     }
   ]
 }

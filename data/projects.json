@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2026-12-31T14:32:11+00:00",
+  "generated_at": "2027-01-01T14:57:42+00:00",
   "active_project": "AniDash-Website",
   "projects": [
     {
@@ -12,14 +12,14 @@
       "language": "Dart",
       "stars": 37,
       "forks": 2,
-      "issues": 1,
-      "pushed_at": "2026-12-31T07:10:09Z",
+      "issues": 4,
+      "pushed_at": "2027-01-01T07:13:04Z",
       "release": {
-        "tag": "v6.0.0",
-        "name": "AniDash v6.0.0",
-        "published_at": "2026-12-30T12:52:17Z",
-        "downloads": 332,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v6.0.0"
+        "tag": "v6.1.3",
+        "name": "AniDash v6.1.3",
+        "published_at": "2027-01-01T06:54:34Z",
+        "downloads": 207,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v6.1.3"
       },
       "commits": [
         {
@@ -58,15 +58,21 @@
       "stars": 4,
       "forks": 0,
       "issues": 0,
-      "pushed_at": "2026-12-30T13:57:17Z",
+      "pushed_at": "2026-12-31T15:16:39Z",
       "release": {
-        "tag": "v2.0.6",
-        "name": "v2.0.6",
-        "published_at": "2026-12-30T05:09:30Z",
-        "downloads": 82,
-        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.6"
+        "tag": "v2.0.7",
+        "name": "v2.0.7",
+        "published_at": "2026-12-31T15:16:40Z",
+        "downloads": 101,
+        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.7"
       },
       "commits": [
+        {
+          "sha": "2ae45b9",
+          "message": "release: v2.0.7 onboarding skip fix, Lite Mode, stronger search, playlist auto-add & New Year 2027 greeting",
+          "date": "2026-12-31T15:16:13Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/2ae45b95c7a8594231a6284ad552d865429e212b"
+        },
         {
           "sha": "f5e37e8",
           "message": "docs: refresh v2.0.6 README showcase & overwrite legacy screenshot URLs",
@@ -84,12 +90,6 @@
           "message": "fix(website): complete SvelteKit 3 & Vite 8 migration for PR #43",
           "date": "2026-12-30T13:26:59Z",
           "url": "https://github.com/anshdeepofficial1/VYBE/commit/5ec2afbc4697a472819349a05dfe5e90c516d29f"
-        },
-        {
-          "sha": "5ba8421",
-          "message": "security(jiosaavn): replace DES decryption with song.generateAuthToken",
-          "date": "2026-12-30T13:26:52Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/5ba8421713a22f5157cadb89b20743ffb0146984"
         }
       ]
     },
@@ -142,7 +142,7 @@
       "stars": 6,
       "forks": 2,
       "issues": 1,
-      "pushed_at": "2026-12-26T10:02:09Z",
+      "pushed_at": "2026-12-31T15:01:23Z",
       "release": {
         "tag": "v2.4.1",
         "name": "ZYLO 2.4.1",
@@ -151,6 +151,12 @@
         "url": "https://github.com/anshdeepofficial1/ZYLO/releases/tag/v2.4.1"
       },
       "commits": [
+        {
+          "sha": "ddbe43b",
+          "message": "Harden stream discovery against direct source failures",
+          "date": "2026-12-31T15:01:09Z",
+          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/ddbe43b41c1ebb13624adf64de1add305a699f39"
+        },
         {
           "sha": "89c98ff",
           "message": "Release ZYLO 2.4.1: navigation and authorized addons",
@@ -168,12 +174,6 @@
           "message": "Focus ZYLO on movies, series and official watch options",
           "date": "2026-12-23T12:17:48Z",
           "url": "https://github.com/anshdeepofficial1/ZYLO/commit/af645d6a644c3f13e55ff10699fce380fb34938d"
-        },
-        {
-          "sha": "4bd5d77",
-          "message": "Revamp ZYLO catalog, settings and browser playback",
-          "date": "2026-12-23T12:04:10Z",
-          "url": "https://github.com/anshdeepofficial1/ZYLO/commit/4bd5d77176ef0cf5e76230cf0e988c226054a176"
         }
       ]
     },
@@ -303,39 +303,39 @@
     {
       "repo": "AniDash-Website",
       "label": "AniDash Web",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Go",
       "homepage": "https://anidashgo.vercel.app",
       "description": null,
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
       "issues": 11,
-      "pushed_at": "2026-12-31T10:58:17Z",
+      "pushed_at": "2027-01-01T10:24:39Z",
       "release": null,
       "commits": [
+        {
+          "sha": "0468876",
+          "message": "Add built-in Miruro extension with reliable own-player playback",
+          "date": "2027-01-01T10:24:30Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/0468876d898ed6cfd6c4c9fc015bb3b549ecd1f2"
+        },
         {
           "sha": "717301e",
           "message": "Add HTTP addon functionality to the page",
           "date": "2026-12-31T10:58:17Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/717301e3bc77d3c899e86cd4b759cfd4f805445d"
+          "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/717301e3bc77d3c899e86cd4b759cfd4f805445d"
         },
         {
           "sha": "9501184",
           "message": "Integrate HTTP addon support into episode browser",
           "date": "2026-12-31T10:56:18Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/950118449afc0dd100163727e33b7be85a967536"
+          "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/950118449afc0dd100163727e33b7be85a967536"
         },
         {
           "sha": "5ab1c51",
           "message": "Add rewrites for Anidash Open API endpoints",
           "date": "2026-12-31T10:56:10Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/5ab1c51878fff8760539c6d263e6a12ea69979e9"
-        },
-        {
-          "sha": "ae9c2e7",
-          "message": "Enhance episode mapping API with CORS support",
-          "date": "2026-12-31T10:56:03Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/ae9c2e7d42303bfe698e29b456a73059a678434e"
+          "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/5ab1c51878fff8760539c6d263e6a12ea69979e9"
         }
       ]
     },
@@ -459,18 +459,34 @@
   ],
   "recent_activity": [
     {
-      "sha": "717301e",
-      "message": "Add HTTP addon functionality to the page",
-      "date": "2026-12-31T10:58:17Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/717301e3bc77d3c899e86cd4b759cfd4f805445d",
+      "sha": "0468876",
+      "message": "Add built-in Miruro extension with reliable own-player playback",
+      "date": "2027-01-01T10:24:30Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/0468876d898ed6cfd6c4c9fc015bb3b549ecd1f2",
       "project": "AniDash Web",
       "repo": "AniDash-Website"
     },
     {
-      "sha": "9501184",
-      "message": "Integrate HTTP addon support into episode browser",
-      "date": "2026-12-31T10:56:18Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Website/commit/950118449afc0dd100163727e33b7be85a967536",
+      "sha": "2ae45b9",
+      "message": "release: v2.0.7 onboarding skip fix, Lite Mode, stronger search, playlist auto-add & New Year 2027 greeting",
+      "date": "2026-12-31T15:16:13Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/2ae45b95c7a8594231a6284ad552d865429e212b",
+      "project": "VYBE",
+      "repo": "VYBE"
+    },
+    {
+      "sha": "ddbe43b",
+      "message": "Harden stream discovery against direct source failures",
+      "date": "2026-12-31T15:01:09Z",
+      "url": "https://github.com/anshdeepofficial1/ZYLO/commit/ddbe43b41c1ebb13624adf64de1add305a699f39",
+      "project": "ZYLO",
+      "repo": "ZYLO"
+    },
+    {
+      "sha": "717301e",
+      "message": "Add HTTP addon functionality to the page",
+      "date": "2026-12-31T10:58:17Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/717301e3bc77d3c899e86cd4b759cfd4f805445d",
       "project": "AniDash Web",
       "repo": "AniDash-Website"
     },
@@ -487,22 +503,6 @@
       "message": "docs: refresh v2.0.6 README showcase & overwrite legacy screenshot URLs",
       "date": "2026-12-30T13:57:10Z",
       "url": "https://github.com/anshdeepofficial1/VYBE/commit/f5e37e89dc1099d70084c4176322d9702faaa376",
-      "project": "VYBE",
-      "repo": "VYBE"
-    },
-    {
-      "sha": "1316fac",
-      "message": "Refresh the AniDash README and introduce the AniDash Go desktop tour (#117)",
-      "date": "2026-12-30T13:50:04Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash/commit/1316fac95adf2204b456749045485dfa733e5b55",
-      "project": "AniDash",
-      "repo": "AniDash"
-    },
-    {
-      "sha": "c6f28bf",
-      "message": "Merge pull request #43 from anshdeepofficial1/dependabot/npm_and_yarn/Website/sveltejs/kit-3.7.0",
-      "date": "2026-12-30T13:28:49Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/c6f28bf1950b6b45945c6995f0c166815fd4fb3d",
       "project": "VYBE",
       "repo": "VYBE"
     }

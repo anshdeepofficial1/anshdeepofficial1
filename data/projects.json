@@ -1,6 +1,6 @@
 {
   "username": "anshdeepofficial1",
-  "generated_at": "2027-01-01T14:57:42+00:00",
+  "generated_at": "2027-01-02T13:44:30+00:00",
   "active_project": "AniDash-Website",
   "projects": [
     {
@@ -12,14 +12,14 @@
       "language": "Dart",
       "stars": 37,
       "forks": 2,
-      "issues": 4,
-      "pushed_at": "2027-01-01T07:13:04Z",
+      "issues": 0,
+      "pushed_at": "2027-01-02T12:12:33Z",
       "release": {
-        "tag": "v6.1.3",
-        "name": "AniDash v6.1.3",
-        "published_at": "2027-01-01T06:54:34Z",
-        "downloads": 207,
-        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v6.1.3"
+        "tag": "v6.1.4",
+        "name": "AniDash v6.1.4",
+        "published_at": "2027-01-02T12:12:34Z",
+        "downloads": 45,
+        "url": "https://github.com/anshdeepofficial1/AniDash/releases/tag/v6.1.4"
       },
       "commits": [
         {
@@ -58,15 +58,21 @@
       "stars": 4,
       "forks": 0,
       "issues": 0,
-      "pushed_at": "2026-12-31T15:16:39Z",
+      "pushed_at": "2027-01-02T12:12:17Z",
       "release": {
-        "tag": "v2.0.7",
-        "name": "v2.0.7",
-        "published_at": "2026-12-31T15:16:40Z",
-        "downloads": 101,
-        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.7"
+        "tag": "v2.0.8",
+        "name": "v2.0.8",
+        "published_at": "2027-01-02T12:12:17Z",
+        "downloads": 29,
+        "url": "https://github.com/anshdeepofficial1/VYBE/releases/tag/v2.0.8"
       },
       "commits": [
+        {
+          "sha": "770d283",
+          "message": "release: v2.0.8 speaker protection, DSP headroom, device-aware Lite Mode & 4 ABI APKs",
+          "date": "2027-01-02T12:10:46Z",
+          "url": "https://github.com/anshdeepofficial1/VYBE/commit/770d28325614a30fd54972d7fdc00ea93442ef26"
+        },
         {
           "sha": "2ae45b9",
           "message": "release: v2.0.7 onboarding skip fix, Lite Mode, stronger search, playlist auto-add & New Year 2027 greeting",
@@ -84,12 +90,6 @@
           "message": "Merge pull request #43 from anshdeepofficial1/dependabot/npm_and_yarn/Website/sveltejs/kit-3.7.0",
           "date": "2026-12-30T13:28:49Z",
           "url": "https://github.com/anshdeepofficial1/VYBE/commit/c6f28bf1950b6b45945c6995f0c166815fd4fb3d"
-        },
-        {
-          "sha": "5ec2afb",
-          "message": "fix(website): complete SvelteKit 3 & Vite 8 migration for PR #43",
-          "date": "2026-12-30T13:26:59Z",
-          "url": "https://github.com/anshdeepofficial1/VYBE/commit/5ec2afbc4697a472819349a05dfe5e90c516d29f"
         }
       ]
     },
@@ -310,9 +310,21 @@
       "stars": 0,
       "forks": 0,
       "issues": 11,
-      "pushed_at": "2027-01-01T10:24:39Z",
+      "pushed_at": "2027-01-02T12:50:24Z",
       "release": null,
       "commits": [
+        {
+          "sha": "6f091a5",
+          "message": "Put server extensions first in SUB/DUB rows and declutter player sources",
+          "date": "2027-01-02T12:50:22Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/6f091a5bc9615043b85572eb57a8ad091940d5ed"
+        },
+        {
+          "sha": "6c37a06",
+          "message": "Add direct MegaPlay and ZokoAnime adapters with relay and UI fixes",
+          "date": "2027-01-02T12:28:51Z",
+          "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/6c37a06f5f3208b756d0734567fac047f3fdb9d3"
+        },
         {
           "sha": "0468876",
           "message": "Add built-in Miruro extension with reliable own-player playback",
@@ -324,18 +336,6 @@
           "message": "Add HTTP addon functionality to the page",
           "date": "2026-12-31T10:58:17Z",
           "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/717301e3bc77d3c899e86cd4b759cfd4f805445d"
-        },
-        {
-          "sha": "9501184",
-          "message": "Integrate HTTP addon support into episode browser",
-          "date": "2026-12-31T10:56:18Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/950118449afc0dd100163727e33b7be85a967536"
-        },
-        {
-          "sha": "5ab1c51",
-          "message": "Add rewrites for Anidash Open API endpoints",
-          "date": "2026-12-31T10:56:10Z",
-          "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/5ab1c51878fff8760539c6d263e6a12ea69979e9"
         }
       ]
     },
@@ -459,12 +459,28 @@
   ],
   "recent_activity": [
     {
-      "sha": "0468876",
-      "message": "Add built-in Miruro extension with reliable own-player playback",
-      "date": "2027-01-01T10:24:30Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/0468876d898ed6cfd6c4c9fc015bb3b549ecd1f2",
+      "sha": "6f091a5",
+      "message": "Put server extensions first in SUB/DUB rows and declutter player sources",
+      "date": "2027-01-02T12:50:22Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/6f091a5bc9615043b85572eb57a8ad091940d5ed",
       "project": "AniDash Web",
       "repo": "AniDash-Website"
+    },
+    {
+      "sha": "6c37a06",
+      "message": "Add direct MegaPlay and ZokoAnime adapters with relay and UI fixes",
+      "date": "2027-01-02T12:28:51Z",
+      "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/6c37a06f5f3208b756d0734567fac047f3fdb9d3",
+      "project": "AniDash Web",
+      "repo": "AniDash-Website"
+    },
+    {
+      "sha": "770d283",
+      "message": "release: v2.0.8 speaker protection, DSP headroom, device-aware Lite Mode & 4 ABI APKs",
+      "date": "2027-01-02T12:10:46Z",
+      "url": "https://github.com/anshdeepofficial1/VYBE/commit/770d28325614a30fd54972d7fdc00ea93442ef26",
+      "project": "VYBE",
+      "repo": "VYBE"
     },
     {
       "sha": "2ae45b9",
@@ -483,28 +499,12 @@
       "repo": "ZYLO"
     },
     {
-      "sha": "717301e",
-      "message": "Add HTTP addon functionality to the page",
-      "date": "2026-12-31T10:58:17Z",
-      "url": "https://github.com/anshdeepofficial1/AniDash-Go/commit/717301e3bc77d3c899e86cd4b759cfd4f805445d",
-      "project": "AniDash Web",
-      "repo": "AniDash-Website"
-    },
-    {
       "sha": "1d0398c",
       "message": "fix(mcp): hydrate new watchlist covers and report cloud-only sync accurately",
       "date": "2026-12-31T07:09:56Z",
       "url": "https://github.com/anshdeepofficial1/AniDash/commit/1d0398c922f96595534668a5ed80fbb775bcbb3b",
       "project": "AniDash",
       "repo": "AniDash"
-    },
-    {
-      "sha": "f5e37e8",
-      "message": "docs: refresh v2.0.6 README showcase & overwrite legacy screenshot URLs",
-      "date": "2026-12-30T13:57:10Z",
-      "url": "https://github.com/anshdeepofficial1/VYBE/commit/f5e37e89dc1099d70084c4176322d9702faaa376",
-      "project": "VYBE",
-      "repo": "VYBE"
     }
   ]
 }
